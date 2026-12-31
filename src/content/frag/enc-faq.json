@@ -48,5 +48,20 @@
   "q": "Which bands don't do encores?",
   "a": "Manic Street Preachers, the Stone Roses, the Wedding Present and Foo Fighters are known for skipping them. Taylor Swift had none on the Eras Tour.",
   "section": "no"
+ },
+ {
+  "q": "Do DJs do encores?",
+  "a": "They play one more track, usually with the lights already up and the crowd chanting for it.",
+  "section": "booth"
+ },
+ {
+  "q": "What does the crew do during the encore break?",
+  "a": "Change the set in the dark, swap guitars and hold the house lights down.",
+  "section": "crew"
+ },
+ {
+  "q": "What is a showstopper?",
+  "a": "A song applauded so hard that the performers have to do it again before the show can continue.",
+  "section": "stopper"
  }
 ]

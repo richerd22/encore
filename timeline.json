@@ -49,6 +49,13 @@
   "source_url": "https://playbill.com/article/juan-diego-flrez-sings-first-encore-heard-at-la-scala-in-74-years"
  },
  {
+  "date": "1938",
+  "label": "Eleven times",
+  "detail": "Mary Martin is called back on Broadway.",
+  "era": "Theater",
+  "source_url": "https://www.npr.org/transcripts/150353611"
+ },
+ {
   "date": "1955-05",
   "label": "Encore after encore",
   "detail": "Elvis Presley, before the policy changed.",
@@ -105,6 +112,20 @@
   "source_url": "https://www.npr.org/transcripts/89884693"
  },
  {
+  "date": "1994",
+  "label": "Encores!",
+  "detail": "City Center starts reviving forgotten musicals.",
+  "era": "Theater",
+  "source_url": "https://en.wikipedia.org/wiki/Encores!"
+ },
+ {
+  "date": "1999",
+  "label": "Re-Rewind",
+  "detail": "UK garage puts the DJ's encore in the charts.",
+  "era": "Rock",
+  "source_url": "https://en.wikipedia.org/wiki/Re-Rewind_(The_Crowd_Say_Bo_Selecta)"
+ },
+ {
   "date": "2000",
   "label": "Many hands",
   "detail": "Nature explains why clapping falls into step.",
@@ -124,6 +145,13 @@
   "detail": "And does it in New York.",
   "era": "Bans",
   "source_url": "https://www.npr.org/2008/04/23/89884693/show-stopping-aria-encored-at-the-met"
+ },
+ {
+  "date": "2012-06",
+  "label": "Twelve",
+  "detail": "One song, 12 times, in Paris.",
+  "era": "Rock",
+  "source_url": "https://www.complex.com/music/2012/06/video-jay-z-and-kanye-west-perform-ns-in-paris-12-times"
  },
  {
   "date": "2012-07-14",

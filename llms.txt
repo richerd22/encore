@@ -2,19 +2,23 @@
 
 > An independent, cited guide to the encore: opera audiences who demanded repeats, the paid clappers of Paris, the bans at La Scala and the Met, Elvis leaving the building, how the modern encore works, curfews, and the science of applause.
 
-Independent cited field guide, 5,287 words, 70 sources, updated December 2026. Independent. Not affiliated with any artist, venue, promoter, theater or label. General information.
+Independent cited field guide, 6,578 words, 87 sources, updated December 2026. Independent. Not affiliated with any artist, venue, promoter, theater or label. General information.
 
 ## Sections
 - [Again](https://encore.cold.fyi/again/): "Encore" is a French word that the French don't shout. London opera audiences picked it up around 1712, and what they meant by it was literal: sing that one again, right now, in the middle of the show.
 - [Positively no encores](https://encore.cold.fyi/ban/): By the early 20th century serious opera houses had decided that stopping the story to sing the hit twice was vulgar. La Scala and the Metropolitan Opera both shut it down. The bans held for decades, and it took a run of nine high Cs to break them.
+- [Stopping the show](https://encore.cold.fyi/stopper/): "Showstopper" used to be a plain description. The audience made so much noise that the play couldn't go on until somebody sang the song again. On Broadway it now mostly means a good song, and the encores that look spontaneous were written in.
 - [The man who ran the applause](https://encore.cold.fyi/claque/): In 1830s Paris you could buy an encore. The Opera's applause was run by a big man in a bright coat named Auguste, who studied the score, placed his people around the house and gave them their cues.
 - [The clappers who never left](https://encore.cold.fyi/after/): The claque spread to Milan, Vienna, London and New York, and outlived everybody who tried to abolish it. The Met was still fighting one in 1962. The Bolshoi had one in the 2010s.
 - [How rock got the encore](https://encore.cold.fyi/rock/): The biggest acts of the 1950s and 1960s mostly didn't do encores. They couldn't. Elvis ran straight to a waiting car, and the Beatles were hustled out before the crowd could reach them. The fixed, expected encore came in with 1970s arena rock.
+- [The same song 12 times](https://encore.cold.fyi/paris/): On a tour in 2011 and 2012, Jay-Z and Kanye West finished the night with one song, then did it again, and again. It started at three. In Paris it reached 12, and took the best part of an hour.
 - [Elvis has left the building](https://encore.cold.fyi/elvis/): It was a crowd-control announcement. A promoter used it in 1956 to stop fans chasing the car, and it stuck for 20 years because every night there was a building full of people hoping it wasn't true.
 - [Two minutes in the dark](https://encore.cold.fyi/ritual/): The modern encore has steps, and everyone in the room knows them, including the person at the lighting desk. The tell is the house lights. If they stay down, the band is coming back.
+- [What the crew is doing](https://encore.cold.fyi/crew/): For the audience the encore break is two minutes of noise. For the crew it's a scene change in the dark, with a truck waiting.
 - [The clock](https://encore.cold.fyi/clock/): Most venues have a time after which the sound has to stop. The encore is the part of the show closest to it, so it's the part that gets fined, cut short or unplugged.
 - [Why clapping catches](https://encore.cold.fyi/science/): Applause spreads like a cold. You start because other people have, and you stop because one person got tired. How good the show was has surprisingly little to do with how long it lasts.
 - [Bands that don't](https://encore.cold.fyi/no/): Some acts have never done encores, and more are giving them up. Their reason is mostly the same. The two minutes offstage could be another song.
+- [One more tune](https://encore.cold.fyi/booth/): A DJ can't walk off and come back. So in a club the encore is a shout, usually with the lights already on, and a DJ looking across at whoever is in charge.
 - [The pianist's dessert](https://encore.cold.fyi/recital/): A solo recital is the last place where the encore is still a gamble. Nothing is printed, nobody is told what's coming, and the number depends on the room. The average is about three. In 2007 one pianist played 12.
 - [The longest goodbyes](https://encore.cold.fyi/records/): The record for curtain calls is 165, set by Luciano Pavarotti in Berlin in 1988. It took an hour and seven minutes. That's longer than plenty of concerts.
 - [Why everyone stands now](https://encore.cold.fyi/ovation/): On Broadway a standing ovation used to mean something had happened. Now it means the show is over. Critics have been complaining about it since at least the 1990s, and their favorite explanation is the price of the ticket.
@@ -30,6 +34,8 @@ Independent cited field guide, 5,287 words, 70 sources, updated December 2026. I
 
 ## Sister guides
 - https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
+- https://slot.cold.fyi/ - The Slot: how slot machines work
+- https://playerpiano.cold.fyi/ - The Player Piano: how player pianos work
 - https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work
 - https://claw.cold.fyi/ - The Claw: how claw machines work
 - https://photobooth.cold.fyi/ - The Photo Booth: how photo booths work

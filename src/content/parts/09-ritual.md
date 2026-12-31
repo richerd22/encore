@@ -20,6 +20,8 @@ A British researcher, Emma Webster, watched a great many of them and wrote down 
 6. The band comes back, plays the real last songs and goes.
 7. The lights and the music come up, and everybody turns around.
 
+<figure class="fig"><svg viewBox="0 0 640 330" role="img" aria-label="A line showing the noise in the room. It peaks when the band leaves, sags, turns into a steady beat, climbs, peaks again when the band returns, and falls when the house lights come up."><path d="M160 24V230M406 24V230M560 24V230" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 6"/><path d="M160 230H406" stroke="var(--red)" stroke-width="12"/><path d="M40 210C70 200 90 70 120 60C140 52 150 56 160 70C190 110 200 160 230 172L246 150L262 176L278 146L294 172L310 140L326 164L342 118L358 150L374 92L390 128L406 64C420 44 436 40 450 52C500 90 540 84 590 210" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/><path d="M40 230H600" stroke="currentColor" stroke-width="2"/><text x="160" y="256" text-anchor="middle">They leave</text><text x="283" y="256" text-anchor="middle">Lights stay down</text><text x="406" y="256" text-anchor="middle">They&#39;re back</text><text x="560" y="256" text-anchor="middle">Lights up</text><text x="283" y="286" text-anchor="middle">about two minutes</text><text x="40" y="318">The line is the noise in the room.</text></svg><figcaption>Loose applause sags, finds a beat, and climbs. A sketch, not a measurement.</figcaption></figure>
+
 ### How long do bands wait before an encore?
 
 One to two minutes. At a club in Glasgow the average was two.[^enc-webster]

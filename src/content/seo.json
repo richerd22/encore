@@ -42,7 +42,11 @@
   "world": "Encores around the world: Vienna, K-pop and encore concerts",
   "odd": "U2's lemon, Chuck Berry's fee and other encore stories",
   "recital": "Classical encores: how many pianists play, and the record",
-  "ovation": "Why does every show get a standing ovation now?"
+  "ovation": "Why does every show get a standing ovation now?",
+  "stopper": "What is a showstopper? Broadway's real and staged encores",
+  "paris": "Jay-Z and Kanye West played one song 12 times: how it happened",
+  "booth": "One more tune: do DJs do encores? Rewinds and last records",
+  "crew": "What the crew does during the encore break"
  },
  "noticed": [
   [
@@ -124,6 +128,22 @@
   [
    "He's sitting back down at the piano",
    "/recital/#how-many-encores-does-a-classical-pianist-play"
+  ],
+  [
+   "The lights came on and everyone kept dancing",
+   "/booth/#do-djs-do-encores"
+  ],
+  [
+   "They played the same song again. And again.",
+   "/paris/#how-did-it-get-to-12"
+  ],
+  [
+   "Cases were rolling at the side of the stage",
+   "/crew/#does-the-crew-start-packing-before-the-encore"
+  ],
+  [
+   "The DJ stopped the record and started it over",
+   "/booth/#what-is-a-rewind"
   ]
  ],
  "aliases": {
@@ -146,6 +166,11 @@
   "did-u2-really-get-stuck-in-a-lemon": "u2 lemon popmart",
   "why-does-every-show-get-a-standing-ovation": "standing ovation broadway stand up everyone inflation",
   "who-has-played-the-most-encores-at-a-recital": "kissin most encores piano classical record",
-  "how-many-encores-does-a-classical-pianist-play": "classical recital piano number"
+  "how-many-encores-does-a-classical-pianist-play": "classical recital piano number",
+  "what-is-a-rewind": "reload pull up wheel up selecta dj",
+  "do-djs-do-encores": "one more tune club dj last song night",
+  "what-is-the-most-times-a-song-has-been-played-in-a-row-at-a-concert": "same song repeat jay-z kanye watch the throne same song over and over",
+  "what-happens-on-stage-during-the-encore-break": "crew backstage techs roadies roadie stagehands",
+  "what-is-a-showstopper": "broadway musical theater stop the show"
  }
 }

@@ -32,6 +32,14 @@
   "source_url": "https://playbill.com/article/juan-diego-flrez-sings-first-encore-heard-at-la-scala-in-74-years"
  },
  {
+  "name": "My Heart Belongs to Daddy",
+  "year": "1938",
+  "kind": "Repeat",
+  "place": "New York",
+  "detail": "A newcomer, Mary Martin, is called back for it 11 times, by one critic's account.",
+  "source_url": "https://www.npr.org/transcripts/150353611"
+ },
+ {
   "name": "Elvis Presley",
   "year": "1956",
   "kind": "Refused",
@@ -144,6 +152,14 @@
   "source_url": "https://radar.brookes.ac.uk/radar/file/b68d4819-7fb6-de27-f21d-d1b1d1135c03/1/Webster2012one.pdf"
  },
  {
+  "name": "Nine in a row in Los Angeles",
+  "year": "2011",
+  "kind": "Repeat",
+  "place": "Los Angeles",
+  "detail": "Jay-Z and Kanye West close with one song, nine times.",
+  "source_url": "https://www.spinmagazine.com/2011/12/you-are-now-watching-throne-do-paris-nine-times-night/"
+ },
+ {
   "name": "Springsteen and McCartney",
   "year": "2012",
   "kind": "Cut off",
@@ -160,12 +176,36 @@
   "source_url": "https://m.washingtontimes.com/news/2012/nov/27/taking-names-rolling-stones-face-fine-for-breaking/"
  },
  {
+  "name": "Eleven in Paris",
+  "year": "2012",
+  "kind": "Repeat",
+  "place": "Paris",
+  "detail": "More than 50 minutes of one song.",
+  "source_url": "https://www.spinmagazine.com/2012/06/jay-z-and-kanye-west-do-paris-paris-world-collapses-itself/"
+ },
+ {
+  "name": "Twelve in Paris",
+  "year": "2012",
+  "kind": "Repeat",
+  "place": "Paris",
+  "detail": "The tour's record.",
+  "source_url": "https://www.complex.com/music/2012/06/video-jay-z-and-kanye-west-perform-ns-in-paris-12-times"
+ },
+ {
   "name": "Camarena in La Cenerentola",
   "year": "2014",
   "kind": "Broke a ban",
   "place": "New York",
   "detail": "The third tenor in 70 years.",
   "source_url": "https://www.latinpost.com/articles/11370/20140429/encore-history-met-javier-camarenas-repetition-last-friday.htm"
+ },
+ {
+  "name": "The electric chair",
+  "year": "2019",
+  "kind": "Staging",
+  "place": "On tour",
+  "detail": "The Black Keys inflate a 28-foot prop in the break.",
+  "source_url": "https://plsn.com/articles/designer-insights/the-black-keys-lets-rock-tour/"
  },
  {
   "name": "Twice in Boston",

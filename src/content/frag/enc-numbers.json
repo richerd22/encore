@@ -190,5 +190,45 @@
   "figure": "About 44,000",
   "detail": "Los Angeles.",
   "source_url": "https://v.daum.net/v/20220517153259867"
+ },
+ {
+  "name": "Most plays of one song in a night, Watch the Throne",
+  "year": "2012",
+  "kind": "Records",
+  "figure": "12",
+  "detail": "In Paris.",
+  "source_url": "https://www.complex.com/music/2012/06/video-jay-z-and-kanye-west-perform-ns-in-paris-12-times"
+ },
+ {
+  "name": "Average plays a night, partway through the tour",
+  "year": "2011",
+  "kind": "Records",
+  "figure": "4.94",
+  "detail": "",
+  "source_url": "https://www.rollingstone.com/music/music-news/nias-in-paris-the-definitive-breakdown-103368/"
+ },
+ {
+  "name": "Length of 11 plays in Paris",
+  "year": "2012",
+  "kind": "Records",
+  "figure": "More than 50 minutes",
+  "detail": "",
+  "source_url": "https://www.spinmagazine.com/2012/06/jay-z-and-kanye-west-do-paris-paris-world-collapses-itself/"
+ },
+ {
+  "name": "Real showstoppers one critic has seen",
+  "year": "2012",
+  "kind": "Theater",
+  "figure": "1",
+  "detail": "In decades of going.",
+  "source_url": "https://www.wmra.org/2022-06-06/encore-encore-encore-applauding-the-literal-showstopper"
+ },
+ {
+  "name": "Height of the Black Keys' encore prop",
+  "year": "2019",
+  "kind": "Staging",
+  "figure": "28 feet",
+  "detail": "An inflatable electric chair.",
+  "source_url": "https://plsn.com/articles/designer-insights/the-black-keys-lets-rock-tour/"
  }
 ]

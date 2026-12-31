@@ -118,5 +118,53 @@
   "answer": 1,
   "why": "In Oslo.",
   "section": "odd"
+ },
+ {
+  "q": "How many times did Jay-Z and Kanye West play one song in Paris?",
+  "options": [
+   "3",
+   "7",
+   "12",
+   "20"
+  ],
+  "answer": 2,
+  "why": "It took nearly an hour.",
+  "section": "paris"
+ },
+ {
+  "q": "What do house lights mean in a club that they don't at a concert?",
+  "options": [
+   "Fire",
+   "There may still be one more tune",
+   "Free water",
+   "Encore over"
+  ],
+  "answer": 1,
+  "why": "People dance in the light.",
+  "section": "booth"
+ },
+ {
+  "q": "What did the Black Keys inflate in the encore break?",
+  "options": [
+   "A lemon",
+   "An electric chair",
+   "A pig",
+   "A piano"
+  ],
+  "answer": 1,
+  "why": "It was 28 feet tall.",
+  "section": "crew"
+ },
+ {
+  "q": "Is the \"Hello, Dolly!\" encore spontaneous?",
+  "options": [
+   "Yes",
+   "No, it's staged",
+   "Only on Fridays",
+   "Only in London"
+  ],
+  "answer": 1,
+  "why": "It happens every night.",
+  "section": "stopper"
  }
 ]
