@@ -66,10 +66,22 @@
   "source_url": "https://v.daum.net/v/20220517153259867"
  },
  {
+  "term": "Farewell tour",
+  "definition": "A last tour. Often followed by another.",
+  "section": "farewell",
+  "source_url": "https://www.rollingstone.com/music/music-lists/farewell-tours-not-final-1234980572/elton-john-1977-2-1234980580/"
+ },
+ {
   "term": "Headliner",
   "definition": "The top act on the bill, and usually the only one that gets an encore.",
   "section": "rock",
   "source_url": "https://radar.brookes.ac.uk/radar/file/b68d4819-7fb6-de27-f21d-d1b1d1135c03/1/Webster2012one.pdf"
+ },
+ {
+  "term": "Hidden track",
+  "definition": "A song left off the list, usually after a long silence.",
+  "section": "hidden",
+  "source_url": "https://en.wikipedia.org/wiki/Hidden_track"
  },
  {
   "term": "House lights",
@@ -88,6 +100,30 @@
   "definition": "The vocal regulars in the top seats of La Scala.",
   "section": "after",
   "source_url": "https://www.historytoday.com/archive/music-time/sound-silence"
+ },
+ {
+  "term": "Movement",
+  "definition": "One of the separate parts of a longer piece of music.",
+  "section": "movements",
+  "source_url": "https://amp.classicfm.com/discover-music/why-dont-we-clap-between-movements/"
+ },
+ {
+  "term": "Mukarrar",
+  "definition": "What a listener calls out to hear a line of Urdu poetry again.",
+  "section": "words",
+  "source_url": "https://www.dawn.com/news/1299275"
+ },
+ {
+  "term": "Mushaira",
+  "definition": "A gathering where Urdu poets read aloud.",
+  "section": "words",
+  "source_url": "https://www.dawn.com/news/1299275"
+ },
+ {
+  "term": "Overtime",
+  "definition": "Extra pay when a show runs past the agreed time.",
+  "section": "overtime",
+  "source_url": "https://playbill.com/article/trim-for-the-new-year-broadway-les-miz-now-runs-2-hours-58-minutes-com-93804"
  },
  {
   "term": "Parterre",

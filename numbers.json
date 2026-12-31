@@ -40,6 +40,30 @@
   "source_url": "https://wordhistories.net/2018/10/07/elvis-left-building/"
  },
  {
+  "name": "Silence before \"Her Majesty\"",
+  "year": "1969",
+  "kind": "Time",
+  "figure": "14 seconds",
+  "detail": "On Abbey Road.",
+  "source_url": "https://en.wikipedia.org/wiki/Hidden_track"
+ },
+ {
+  "name": "Years Sinatra stayed retired",
+  "year": "1971 to 1973",
+  "kind": "Time",
+  "figure": "2",
+  "detail": "He'd said that he was serious.",
+  "source_url": "https://www.songfacts.com/blog/writing/goodbye-hello-ten-farewell-tour-fake-outs"
+ },
+ {
+  "name": "Overtime paid by Les Miserables",
+  "year": "1987 to 2000",
+  "kind": "Money",
+  "figure": "About $16 million",
+  "detail": "On Broadway.",
+  "source_url": "https://playbill.com/article/trim-for-the-new-year-broadway-les-miz-now-runs-2-hours-58-minutes-com-93804"
+ },
+ {
   "name": "Curtain calls, opera record",
   "year": "1988",
   "kind": "Records",
@@ -62,6 +86,22 @@
   "figure": "1 hour 20 minutes",
   "detail": "Domingo, Vienna, 101 curtain calls.",
   "source_url": "https://mervinblock.com/?p=42"
+ },
+ {
+  "name": "Minutes cut to stop it",
+  "year": "2000",
+  "kind": "Theater",
+  "figure": "14",
+  "detail": "It had run 3 hours and 12 minutes.",
+  "source_url": "https://playbill.com/article/trim-for-the-new-year-broadway-les-miz-now-runs-2-hours-58-minutes-com-93804"
+ },
+ {
+  "name": "Longest standing ovation at Cannes",
+  "year": "2006",
+  "kind": "Records",
+  "figure": "22 minutes",
+  "detail": "For Pan's Labyrinth.",
+  "source_url": "https://ca.news.yahoo.com/longest-standing-ovation-cannes-whopping-080801147.html"
  },
  {
   "name": "Years between encores at La Scala",
@@ -94,6 +134,14 @@
   "figure": "4.94",
   "detail": "",
   "source_url": "https://www.rollingstone.com/music/music-news/nias-in-paris-the-definitive-breakdown-103368/"
+ },
+ {
+  "name": "Encores ordered by Hilary Hahn",
+  "year": "2011",
+  "kind": "Records",
+  "figure": "27",
+  "detail": "More than 400 people entered the contest for the last one.",
+  "source_url": "https://www.wfae.org/2013-11-03/hilary-hahn-in-27-pieces-the-hilary-hahn-encores"
  },
  {
   "name": "Average wait before an encore at a Glasgow club",
@@ -144,6 +192,22 @@
   "source_url": "https://www.wmra.org/2022-06-06/encore-encore-encore-applauding-the-literal-showstopper"
  },
  {
+  "name": "Springsteen's longest show",
+  "year": "2012",
+  "kind": "Time",
+  "figure": "4 hours 6 minutes",
+  "detail": "In Helsinki.",
+  "source_url": "https://ultimateclassicrock.com/bruce-springsteen-ends-european-tour-with-four-hour-show/"
+ },
+ {
+  "name": "Encores in that show",
+  "year": "2012",
+  "kind": "Records",
+  "figure": "10",
+  "detail": "Out of 33 songs.",
+  "source_url": "https://jambands.com/?p=50567"
+ },
+ {
   "name": "First clap after a talk ends",
   "year": "2013",
   "kind": "Time",
@@ -190,6 +254,22 @@
   "figure": "About 44,000",
   "detail": "Los Angeles.",
   "source_url": "https://v.daum.net/v/20220517153259867"
+ },
+ {
+  "name": "Setlists on setlist.fm",
+  "year": "2024",
+  "kind": "History",
+  "figure": "Over 8 million",
+  "detail": "From more than 360,000 acts.",
+  "source_url": "https://www.irishtimes.com/media/2024/06/25/taylor-swift-fans-arent-the-only-ones-to-suffer-setlist-envy"
+ },
+ {
+  "name": "Two timings of one Cannes ovation",
+  "year": "2026",
+  "kind": "Records",
+  "figure": "16 and 20 minutes",
+  "detail": "From rival trade papers.",
+  "source_url": "https://www.malaymail.com/news/showbiz/2026/05/23/at-cannes-long-ovations-grab-attention-but-do-they-mean-anything/221116"
  },
  {
   "name": "Curtain calls, ballet record",

@@ -16,6 +16,22 @@
  },
  {
   "n": 2,
+  "slug": "words",
+  "title": "What to shout",
+  "short": "The French don't shout \"encore,\" the Germans want an extra helping, and in India a stadium will shout \"once more\" in English. In an Urdu poetry reading there's a word for it, and one great poet hardly ever said it.",
+  "url": "https://encore.cold.fyi/words/",
+  "words": 331,
+  "sources": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ {
+  "n": 3,
   "slug": "ban",
   "title": "Positively no encores",
   "short": "By the early 20th century serious opera houses had decided that stopping the story to sing the hit twice was vulgar. La Scala and the Metropolitan Opera both shut it down. The bans held for decades, and it took a run of nine high Cs to break them.",
@@ -25,55 +41,26 @@
    1,
    3,
    5,
-   6,
-   7,
-   8,
-   9,
-   10,
-   11,
    12,
-   13
-  ]
- },
- {
-  "n": 3,
-  "slug": "stopper",
-  "title": "Stopping the show",
-  "short": "\"Showstopper\" used to be a plain description. The audience made so much noise that the play couldn't go on until somebody sang the song again. On Broadway it now mostly means a good song, and the encores that look spontaneous were written in.",
-  "url": "https://encore.cold.fyi/stopper/",
-  "words": 337,
-  "sources": [
+   13,
    14,
    15,
-   16
+   16,
+   17,
+   18,
+   19
   ]
  },
  {
   "n": 4,
-  "slug": "claque",
-  "title": "The man who ran the applause",
-  "short": "In 1830s Paris you could buy an encore. The Opera's applause was run by a big man in a bright coat named Auguste, who studied the score, placed his people around the house and gave them their cues.",
-  "url": "https://encore.cold.fyi/claque/",
-  "words": 410,
+  "slug": "movements",
+  "title": "When you're not allowed to clap",
+  "short": "At a symphony concert you wait until the very end, and everybody stares if you don't. Mozart and Beethoven would have been insulted. The rule is barely more than 100 years old, and plenty of musicians would like it gone.",
+  "url": "https://encore.cold.fyi/movements/",
+  "words": 324,
   "sources": [
-   17,
-   18,
-   19,
    20,
-   21
-  ]
- },
- {
-  "n": 5,
-  "slug": "after",
-  "title": "The clappers who never left",
-  "short": "The claque spread to Milan, Vienna, London and New York, and outlived everybody who tried to abolish it. The Met was still fighting one in 1962. The Bolshoi had one in the 2010s.",
-  "url": "https://encore.cold.fyi/after/",
-  "words": 317,
-  "sources": [
-   1,
-   7,
-   18,
+   21,
    22,
    23,
    24,
@@ -81,7 +68,52 @@
   ]
  },
  {
+  "n": 5,
+  "slug": "stopper",
+  "title": "Stopping the show",
+  "short": "\"Showstopper\" used to be a plain description. The audience made so much noise that the play couldn't go on until somebody sang the song again. On Broadway it now mostly means a good song, and the encores that look spontaneous were written in.",
+  "url": "https://encore.cold.fyi/stopper/",
+  "words": 337,
+  "sources": [
+   26,
+   27,
+   28
+  ]
+ },
+ {
   "n": 6,
+  "slug": "claque",
+  "title": "The man who ran the applause",
+  "short": "In 1830s Paris you could buy an encore. The Opera's applause was run by a big man in a bright coat named Auguste, who studied the score, placed his people around the house and gave them their cues.",
+  "url": "https://encore.cold.fyi/claque/",
+  "words": 410,
+  "sources": [
+   29,
+   30,
+   31,
+   32,
+   33
+  ]
+ },
+ {
+  "n": 7,
+  "slug": "after",
+  "title": "The clappers who never left",
+  "short": "The claque spread to Milan, Vienna, London and New York, and outlived everybody who tried to abolish it. The Met was still fighting one in 1962. The Bolshoi had one in the 2010s.",
+  "url": "https://encore.cold.fyi/after/",
+  "words": 317,
+  "sources": [
+   1,
+   13,
+   30,
+   34,
+   35,
+   36,
+   37
+  ]
+ },
+ {
+  "n": 8,
   "slug": "rock",
   "title": "How rock got the encore",
   "short": "The biggest acts of the 1950s and 1960s mostly didn't do encores. They couldn't. Elvis ran straight to a waiting car, and the Beatles were hustled out before the crowd could reach them. The fixed, expected encore came in with 1970s arena rock.",
@@ -89,45 +121,62 @@
   "words": 346,
   "sources": [
    1,
-   26,
-   27
+   38,
+   39
   ]
  },
  {
-  "n": 7,
+  "n": 9,
   "slug": "paris",
   "title": "The same song 12 times",
   "short": "On a tour in 2011 and 2012, Jay-Z and Kanye West finished the night with one song, then did it again, and again. It started at three. In Paris it reached 12, and took the best part of an hour.",
   "url": "https://encore.cold.fyi/paris/",
   "words": 288,
   "sources": [
-   28,
-   29,
-   30,
-   31,
-   32,
-   33,
-   34
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46
   ]
  },
  {
-  "n": 8,
+  "n": 10,
   "slug": "elvis",
   "title": "Elvis has left the building",
   "short": "It was a crowd-control announcement. A promoter used it in 1956 to stop fans chasing the car, and it stuck for 20 years because every night there was a building full of people hoping it wasn't true.",
   "url": "https://encore.cold.fyi/elvis/",
   "words": 285,
   "sources": [
-   35,
-   36,
-   37,
-   38,
-   39,
-   40
+   47,
+   48,
+   49,
+   50,
+   51,
+   52
   ]
  },
  {
-  "n": 9,
+  "n": 11,
+  "slug": "freebird",
+  "title": "Somebody always shouts it",
+  "short": "\"Free Bird\" was the encore. Fans of Lynyrd Skynyrd shouted for it because it was the last thing the band played, and one night in 1976 it went on a record. Fifty years later people shout it at string quartets.",
+  "url": "https://encore.cold.fyi/freebird/",
+  "words": 300,
+  "sources": [
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59
+  ]
+ },
+ {
+  "n": 12,
   "slug": "ritual",
   "title": "Two minutes in the dark",
   "short": "The modern encore has steps, and everyone in the room knows them, including the person at the lighting desk. The tell is the house lights. If they stay down, the band is coming back.",
@@ -135,82 +184,18 @@
   "words": 478,
   "sources": [
    1,
-   41,
-   42,
-   43
-  ]
- },
- {
-  "n": 10,
-  "slug": "crew",
-  "title": "What the crew is doing",
-  "short": "For the audience the encore break is two minutes of noise. For the crew it's a scene change in the dark, with a truck waiting.",
-  "url": "https://encore.cold.fyi/crew/",
-  "words": 300,
-  "sources": [
-   1,
-   44,
-   45,
-   46
-  ]
- },
- {
-  "n": 11,
-  "slug": "clock",
-  "title": "The clock",
-  "short": "Most venues have a time after which the sound has to stop. The encore is the part of the show closest to it, so it's the part that gets fined, cut short or unplugged.",
-  "url": "https://encore.cold.fyi/clock/",
-  "words": 382,
-  "sources": [
-   1,
-   47,
-   48,
-   49,
-   50,
-   51
-  ]
- },
- {
-  "n": 12,
-  "slug": "science",
-  "title": "Why clapping catches",
-  "short": "Applause spreads like a cold. You start because other people have, and you stop because one person got tired. How good the show was has surprisingly little to do with how long it lasts.",
-  "url": "https://encore.cold.fyi/science/",
-  "words": 339,
-  "sources": [
-   1,
-   52,
-   53,
-   54,
-   55,
-   56,
-   57,
-   58
-  ]
- },
- {
-  "n": 13,
-  "slug": "no",
-  "title": "Bands that don't",
-  "short": "Some acts have never done encores, and more are giving them up. Their reason is mostly the same. The two minutes offstage could be another song.",
-  "url": "https://encore.cold.fyi/no/",
-  "words": 370,
-  "sources": [
-   1,
-   43,
-   59,
    60,
    61,
    62
   ]
  },
  {
-  "n": 14,
-  "slug": "booth",
-  "title": "One more tune",
-  "short": "A DJ can't walk off and come back. So in a club the encore is a shout, usually with the lights already on, and a DJ looking across at whoever is in charge.",
-  "url": "https://encore.cold.fyi/booth/",
-  "words": 333,
+  "n": 13,
+  "slug": "setlist",
+  "title": "They looked it up",
+  "short": "The encore used to be a secret for at least the first night of a tour. Now there's a website with more than eight million setlists on it, and half the row knows what's coming and which song to go to the bathroom in.",
+  "url": "https://encore.cold.fyi/setlist/",
+  "words": 332,
   "sources": [
    63,
    64,
@@ -219,17 +204,28 @@
   ]
  },
  {
-  "n": 15,
-  "slug": "recital",
-  "title": "The pianist's dessert",
-  "short": "A solo recital is the last place where the encore is still a gamble. Nothing is printed, nobody is told what's coming, and the number depends on the room. The average is about three. In 2007 one pianist played 12.",
-  "url": "https://encore.cold.fyi/recital/",
-  "words": 341,
+  "n": 14,
+  "slug": "crew",
+  "title": "What the crew is doing",
+  "short": "For the audience the encore break is two minutes of noise. For the crew it's a scene change in the dark, with a truck waiting.",
+  "url": "https://encore.cold.fyi/crew/",
+  "words": 300,
   "sources": [
-   2,
+   1,
    67,
    68,
-   69,
+   69
+  ]
+ },
+ {
+  "n": 15,
+  "slug": "clock",
+  "title": "The clock",
+  "short": "Most venues have a time after which the sound has to stop. The encore is the part of the show closest to it, so it's the part that gets fined, cut short or unplugged.",
+  "url": "https://encore.cold.fyi/clock/",
+  "words": 382,
+  "sources": [
+   1,
    70,
    71,
    72,
@@ -239,6 +235,133 @@
  },
  {
   "n": 16,
+  "slug": "overtime",
+  "title": "What a long goodbye costs",
+  "short": "On Broadway a musical that ran 12 minutes over three hours cost its producers $16 million in overtime. They cut it. When you wonder why the bows are so quick, somebody in the wings may be looking at a clock.",
+  "url": "https://encore.cold.fyi/overtime/",
+  "words": 240,
+  "sources": [
+   75,
+   76
+  ]
+ },
+ {
+  "n": 17,
+  "slug": "marathon",
+  "title": "Four hours and six minutes",
+  "short": "On July 31, 2012, in Helsinki, Bruce Springsteen played the longest show of his life. Ten of the songs were encores. Two weeks earlier somebody in London had pulled the plug on him.",
+  "url": "https://encore.cold.fyi/marathon/",
+  "words": 285,
+  "sources": [
+   77,
+   78,
+   79,
+   80,
+   81
+  ]
+ },
+ {
+  "n": 18,
+  "slug": "science",
+  "title": "Why clapping catches",
+  "short": "Applause spreads like a cold. You start because other people have, and you stop because one person got tired. How good the show was has surprisingly little to do with how long it lasts.",
+  "url": "https://encore.cold.fyi/science/",
+  "words": 339,
+  "sources": [
+   1,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88
+  ]
+ },
+ {
+  "n": 19,
+  "slug": "no",
+  "title": "Bands that don't",
+  "short": "Some acts have never done encores, and more are giving them up. Their reason is mostly the same. The two minutes offstage could be another song.",
+  "url": "https://encore.cold.fyi/no/",
+  "words": 493,
+  "sources": [
+   1,
+   62,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96
+  ]
+ },
+ {
+  "n": 20,
+  "slug": "farewell",
+  "title": "Goodbye, again",
+  "short": "A farewell tour is an encore for a whole career. The lights go down, the crowd roars, and a few years later they're back. Frank Sinatra lasted two years. Cher swore to God.",
+  "url": "https://encore.cold.fyi/farewell/",
+  "words": 278,
+  "sources": [
+   97,
+   98,
+   99,
+   100
+  ]
+ },
+ {
+  "n": 21,
+  "slug": "booth",
+  "title": "One more tune",
+  "short": "A DJ can't walk off and come back. So in a club the encore is a shout, usually with the lights already on, and a DJ looking across at whoever is in charge.",
+  "url": "https://encore.cold.fyi/booth/",
+  "words": 333,
+  "sources": [
+   101,
+   102,
+   103,
+   104
+  ]
+ },
+ {
+  "n": 22,
+  "slug": "recital",
+  "title": "The pianist's dessert",
+  "short": "A solo recital is the last place where the encore is still a gamble. Nothing is printed, nobody is told what's coming, and the number depends on the room. The average is about three. In 2007 one pianist played 12.",
+  "url": "https://encore.cold.fyi/recital/",
+  "words": 341,
+  "sources": [
+   2,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112
+  ]
+ },
+ {
+  "n": 23,
+  "slug": "bonbons",
+  "title": "The two-minute present",
+  "short": "Violinists had whole books of tiny pieces written to be played after the concert was over. Then new ones got rare, so one player rang up 26 composers and asked for more.",
+  "url": "https://encore.cold.fyi/bonbons/",
+  "words": 255,
+  "sources": [
+   113,
+   114,
+   115,
+   116,
+   117
+  ]
+ },
+ {
+  "n": 24,
   "slug": "records",
   "title": "The longest goodbyes",
   "short": "The record for curtain calls is 165, set by Luciano Pavarotti in Berlin in 1988. It took an hour and seven minutes. That's longer than plenty of concerts.",
@@ -246,42 +369,88 @@
   "words": 294,
   "sources": [
    1,
-   75,
-   76,
-   77,
-   78
+   6,
+   118,
+   119,
+   120
   ]
  },
  {
-  "n": 17,
+  "n": 25,
+  "slug": "hidden",
+  "title": "The encore on the record",
+  "short": "The last song ends. If you were too lazy to get up, there was one more. For about 20 years bands hid songs at the end of CDs, after minutes of silence. It began with a tape operator who'd been told never to throw anything away.",
+  "url": "https://encore.cold.fyi/hidden/",
+  "words": 311,
+  "sources": [
+   121,
+   122,
+   123,
+   124,
+   125
+  ]
+ },
+ {
+  "n": 26,
   "slug": "ovation",
   "title": "Why everyone stands now",
   "short": "On Broadway a standing ovation used to mean something had happened. Now it means the show is over. Critics have been complaining about it since at least the 1990s, and their favorite explanation is the price of the ticket.",
   "url": "https://encore.cold.fyi/ovation/",
   "words": 325,
   "sources": [
-   79,
-   80,
-   81,
-   82,
-   83,
-   84
+   126,
+   127,
+   128,
+   129,
+   130,
+   131
   ]
  },
  {
-  "n": 18,
+  "n": 27,
+  "slug": "cannes",
+  "title": "Twenty-two minutes for a film",
+  "short": "At the Cannes Film Festival people stand and clap for the length of a sitcom, and reporters time it. The record is 22 minutes. Nobody can agree on the times, and they don't predict anything.",
+  "url": "https://encore.cold.fyi/cannes/",
+  "words": 331,
+  "sources": [
+   132,
+   133,
+   134,
+   135,
+   136
+  ]
+ },
+ {
+  "n": 28,
   "slug": "bows",
   "title": "Taking a bow",
   "short": "The curtain call is the encore's quieter cousin. Nobody sings anything, but plenty of shows have used those two minutes to finish the story, save the evening or tip a jug of water over the star.",
   "url": "https://encore.cold.fyi/bows/",
   "words": 399,
   "sources": [
-   85,
-   86
+   137,
+   138
   ]
  },
  {
-  "n": 19,
+  "n": 29,
+  "slug": "dugout",
+  "title": "The curtain call at the ballpark",
+  "short": "When a baseball player hits a big one, the crowd won't sit down until he comes back up the steps and lifts his cap. In 1960 one of the greatest hitters of all wouldn't do it, in the last minutes of his career.",
+  "url": "https://encore.cold.fyi/dugout/",
+  "words": 322,
+  "sources": [
+   139,
+   140,
+   141,
+   142,
+   143,
+   144
+  ]
+ },
+ {
+  "n": 30,
   "slug": "world",
   "title": "Encores elsewhere",
   "short": "The most dependable encores in the world are two pieces of Austrian dance music on January 1. The most democratic are in K-pop, where the audience picks the song. And in Korea an \"encore\" can be an entire concert.",
@@ -291,30 +460,30 @@
    1,
    3,
    5,
-   73,
-   87,
-   88,
-   89
+   111,
+   145,
+   146,
+   147
   ]
  },
  {
-  "n": 20,
+  "n": 31,
   "slug": "japan",
   "title": "Ankoru",
   "short": "In Japan the audience still does the work. The lights stay low, thousands of people chant one French word in time, and hardly anyone leaves.",
   "url": "https://encore.cold.fyi/japan/",
   "words": 299,
   "sources": [
-   90,
-   91,
-   92,
-   93,
-   94,
-   95
+   148,
+   149,
+   150,
+   151,
+   152,
+   153
   ]
  },
  {
-  "n": 21,
+  "n": 32,
   "slug": "odd",
   "title": "The odd stuff",
   "short": "Chuck Berry considered an encore to be unpaid overtime. U2 spent part of one locked inside a lemon.",
@@ -322,7 +491,7 @@
   "words": 315,
   "sources": [
    1,
-   73
+   111
   ]
  }
 ]

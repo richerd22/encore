@@ -48,7 +48,18 @@
   "booth": "One more tune: do DJs do encores? Rewinds and last records",
   "crew": "What the crew does during the encore break",
   "bows": "The curtain call: when actors started bowing, and the best ones",
-  "japan": "Ankoru: how encores work at concerts in Japan"
+  "japan": "Ankoru: how encores work at concerts in Japan",
+  "words": "How to ask for an encore in French, German, Spanish and Urdu",
+  "movements": "Why don't you clap between movements? Where the rule came from",
+  "bonbons": "What is an encore piece? Kreisler, Heifetz and Hilary Hahn",
+  "cannes": "The longest standing ovations at Cannes, and who times them",
+  "freebird": "Why do people yell \"Free Bird\" at concerts? The real origin",
+  "setlist": "Setlist spoilers: how fans know the encore in advance",
+  "marathon": "Bruce Springsteen's longest concert: 4 hours, 6 minutes",
+  "overtime": "Broadway overtime: why Les Miserables cut 14 minutes",
+  "dugout": "The baseball curtain call, and why Ted Williams refused one",
+  "farewell": "Farewell tours that weren't: Sinatra, Cher, Kiss and Ozzy",
+  "hidden": "Hidden tracks: the encore at the end of the CD"
  },
  "noticed": [
   [
@@ -154,6 +165,34 @@
   [
    "Everyone was chanting one word in time",
    "/japan/#what-do-japanese-fans-shout-for-an-encore"
+  ],
+  [
+   "Somebody yelled Free Bird",
+   "/freebird/#why-do-people-yell-free-bird-at-concerts"
+  ],
+  [
+   "I clapped and everyone looked at me",
+   "/movements/#is-it-rude-to-clap-in-the-wrong-place"
+  ],
+  [
+   "This was supposed to be their last tour",
+   "/farewell/#do-farewell-tours-ever-stick"
+  ],
+  [
+   "He came back out and waved his cap",
+   "/dugout/#what-is-a-curtain-call-in-baseball"
+  ],
+  [
+   "They clapped for 20 minutes at a movie",
+   "/cannes/#why-do-the-ovations-last-so-long"
+  ],
+  [
+   "The person next to me already knew the songs",
+   "/setlist/#how-do-people-know-the-encore-in-advance"
+  ],
+  [
+   "There was another song after the silence",
+   "/hidden/#what-is-a-hidden-track"
   ]
  ],
  "aliases": {
@@ -183,6 +222,18 @@
   "what-happens-on-stage-during-the-encore-break": "crew backstage techs roadies roadie stagehands",
   "what-is-a-showstopper": "broadway musical theater stop the show",
   "what-do-japanese-fans-shout-for-an-encore": "japanese japan jpop ankoru chant",
-  "when-did-actors-start-taking-a-curtain-call": "bow bowing curtain call history"
+  "when-did-actors-start-taking-a-curtain-call": "bow bowing curtain call history",
+  "why-do-people-yell-free-bird-at-concerts": "freebird lynyrd skynyrd shout",
+  "how-do-you-ask-for-an-encore-in-other-languages": "zugabe otra bis une autre once more french german spanish",
+  "why-don-t-people-clap-between-movements": "when to clap symphony classical concert",
+  "what-is-the-longest-standing-ovation-at-cannes": "cannes ovation film festival minutes",
+  "do-farewell-tours-ever-stick": "farewell tour kiss cher ozzy sinatra retirement",
+  "what-is-bruce-springsteen-s-longest-concert": "springsteen helsinki 4 hours",
+  "what-is-a-curtain-call-in-baseball": "ted williams roger maris tip cap",
+  "what-is-a-hidden-track": "secret song nirvana beatles",
+  "why-does-overtime-matter-in-a-theater": "broadway overtime les miserables",
+  "is-the-encore-dying": "fake encore 2026 aldean",
+  "how-do-people-know-the-encore-in-advance": "setlist.fm spoilers",
+  "what-is-in-27-pieces": "hilary hahn violin encores"
  }
 }

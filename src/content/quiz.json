@@ -190,5 +190,53 @@
   "answer": 1,
   "why": "It's \"encore\" in Japanese sounds.",
   "section": "japan"
+ },
+ {
+  "q": "How long is the longest reported standing ovation at Cannes?",
+  "options": [
+   "7 minutes",
+   "12 minutes",
+   "22 minutes",
+   "45 minutes"
+  ],
+  "answer": 2,
+  "why": "It was for Pan's Labyrinth, in 2006.",
+  "section": "cannes"
+ },
+ {
+  "q": "What did Ted Williams do after his last home run?",
+  "options": [
+   "Took a bow",
+   "Stayed in the dugout",
+   "Threw his cap",
+   "Made a speech"
+  ],
+  "answer": 1,
+  "why": "He'd sworn years before never to tip his cap again.",
+  "section": "dugout"
+ },
+ {
+  "q": "What does a listener call out at an Urdu poetry reading to hear a line again?",
+  "options": [
+   "Mukarrar",
+   "Zugabe",
+   "Bis",
+   "Otra"
+  ],
+  "answer": 0,
+  "why": "It means again.",
+  "section": "words"
+ },
+ {
+  "q": "Why did Les Miserables lose 14 minutes in 2000?",
+  "options": [
+   "Bad reviews",
+   "A broken set",
+   "The star was ill",
+   "Overtime"
+  ],
+  "answer": 3,
+  "why": "It had paid about $16 million in it.",
+  "section": "overtime"
  }
 ]

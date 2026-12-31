@@ -1,9 +1,9 @@
 [
  {
-  "term": "Encore",
-  "definition": "A performance given after the end, or a repeat, at the audience's demand. French for \"again.\"",
-  "section": "again",
-  "source_url": "https://radar.brookes.ac.uk/radar/file/b68d4819-7fb6-de27-f21d-d1b1d1135c03/1/Webster2012one.pdf"
+  "term": "Ankoru",
+  "definition": "The Japanese form of \"encore,\" chanted by the crowd.",
+  "section": "japan",
+  "source_url": "https://hinative.com/questions/26171688"
  },
  {
   "term": "Bis",
@@ -18,46 +18,16 @@
   "source_url": "https://radar.brookes.ac.uk/radar/file/b68d4819-7fb6-de27-f21d-d1b1d1135c03/1/Webster2012one.pdf"
  },
  {
-  "term": "Claque",
-  "definition": "An organized group in the audience paid to applaud.",
-  "section": "claque",
-  "source_url": "https://operahollandpark.com/news/claques/"
- },
- {
   "term": "Chef de claque",
   "definition": "The leader who decides when the claque reacts.",
   "section": "claque",
   "source_url": "https://daily.jstor.org/paid-applauders-paris-opera-claques"
  },
  {
-  "term": "Parterre",
-  "definition": "The floor of the theater, where the Paris claque sat.",
+  "term": "Claque",
+  "definition": "An organized group in the audience paid to applaud.",
   "section": "claque",
-  "source_url": "https://www.gwern.net/doc/history/1946-crosten.pdf"
- },
- {
-  "term": "Loggionisti",
-  "definition": "The vocal regulars in the top seats of La Scala.",
-  "section": "after",
-  "source_url": "https://www.historytoday.com/archive/music-time/sound-silence"
- },
- {
-  "term": "Curtain call",
-  "definition": "Performers returning to bow, not to perform.",
-  "section": "records",
-  "source_url": "https://www.guinnessworldrecords.com/world-records/69661-most-curtain-calls"
- },
- {
-  "term": "House lights",
-  "definition": "The lights over the audience. While they are down, the show is not over.",
-  "section": "ritual",
-  "source_url": "https://radar.brookes.ac.uk/radar/file/b68d4819-7fb6-de27-f21d-d1b1d1135c03/1/Webster2012one.pdf"
- },
- {
-  "term": "Setlist",
-  "definition": "The running order of songs, usually with a line above the encore.",
-  "section": "ritual",
-  "source_url": "https://www.thecurrent.org/feature/2020/01/29/have-encores-outlived-their-purpose-discuss"
+  "source_url": "https://operahollandpark.com/news/claques/"
  },
  {
   "term": "Curfew",
@@ -66,40 +36,22 @@
   "source_url": "https://www.npr.org/sections/thetwo-way/2012/07/16/156840164/twist-but-dont-shout-mccartney-springsteen-have-plug-pulled-in-london"
  },
  {
-  "term": "Headliner",
-  "definition": "The top act on the bill, and usually the only one that gets an encore.",
-  "section": "rock",
+  "term": "Curtain call",
+  "definition": "Performers returning to bow, not to perform.",
+  "section": "records",
+  "source_url": "https://www.guinnessworldrecords.com/world-records/69661-most-curtain-calls"
+ },
+ {
+  "term": "Double encore",
+  "definition": "A second encore after the first.",
+  "section": "japan",
+  "source_url": "https://en.wikipedia.org/wiki/Japan_Dome_Tour"
+ },
+ {
+  "term": "Encore",
+  "definition": "A performance given after the end, or a repeat, at the audience's demand. French for \"again.\"",
+  "section": "again",
   "source_url": "https://radar.brookes.ac.uk/radar/file/b68d4819-7fb6-de27-f21d-d1b1d1135c03/1/Webster2012one.pdf"
- },
- {
-  "term": "Social contagion",
-  "definition": "A behavior spreading from person to person like an infection.",
-  "section": "science",
-  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4043176"
- },
- {
-  "term": "Period doubling",
-  "definition": "A crowd halving its clapping speed, which lets it fall into step.",
-  "section": "science",
-  "source_url": "https://www.doi.org/10.1038/35002660"
- },
- {
-  "term": "Encore concert",
-  "definition": "In K-pop, a full extra show at the end of a tour.",
-  "section": "world",
-  "source_url": "https://v.daum.net/v/20220517153259867"
- },
- {
-  "term": "Showstopper",
-  "definition": "A number applauded so hard that the show can't go on.",
-  "section": "stopper",
-  "source_url": "https://www.npr.org/transcripts/150353611"
- },
- {
-  "term": "Rewind",
-  "definition": "A DJ stopping a record and starting it again because the crowd asked. Also a reload.",
-  "section": "booth",
-  "source_url": "https://en.wikipedia.org/wiki/Re-Rewind_(The_Crowd_Say_Bo_Selecta)"
  },
  {
   "term": "Encore break",
@@ -108,21 +60,105 @@
   "source_url": "https://plsn.com/articles/designer-insights/the-black-keys-lets-rock-tour/"
  },
  {
+  "term": "Encore concert",
+  "definition": "In K-pop, a full extra show at the end of a tour.",
+  "section": "world",
+  "source_url": "https://v.daum.net/v/20220517153259867"
+ },
+ {
+  "term": "Farewell tour",
+  "definition": "A last tour. Often followed by another.",
+  "section": "farewell",
+  "source_url": "https://www.rollingstone.com/music/music-lists/farewell-tours-not-final-1234980572/elton-john-1977-2-1234980580/"
+ },
+ {
+  "term": "Headliner",
+  "definition": "The top act on the bill, and usually the only one that gets an encore.",
+  "section": "rock",
+  "source_url": "https://radar.brookes.ac.uk/radar/file/b68d4819-7fb6-de27-f21d-d1b1d1135c03/1/Webster2012one.pdf"
+ },
+ {
+  "term": "Hidden track",
+  "definition": "A song left off the list, usually after a long silence.",
+  "section": "hidden",
+  "source_url": "https://en.wikipedia.org/wiki/Hidden_track"
+ },
+ {
+  "term": "House lights",
+  "definition": "The lights over the audience. While they are down, the show is not over.",
+  "section": "ritual",
+  "source_url": "https://radar.brookes.ac.uk/radar/file/b68d4819-7fb6-de27-f21d-d1b1d1135c03/1/Webster2012one.pdf"
+ },
+ {
   "term": "Load-out",
   "definition": "Packing the show back into the trucks.",
   "section": "crew",
   "source_url": "http://thatsmygig.blogspot.com/2013/09/spotlight-interview-josh-mockerman-tim.html"
  },
  {
-  "term": "Ankoru",
-  "definition": "The Japanese form of \"encore,\" chanted by the crowd.",
-  "section": "japan",
-  "source_url": "https://hinative.com/questions/26171688"
+  "term": "Loggionisti",
+  "definition": "The vocal regulars in the top seats of La Scala.",
+  "section": "after",
+  "source_url": "https://www.historytoday.com/archive/music-time/sound-silence"
  },
  {
-  "term": "Double encore",
-  "definition": "A second encore after the first.",
-  "section": "japan",
-  "source_url": "https://en.wikipedia.org/wiki/Japan_Dome_Tour"
+  "term": "Movement",
+  "definition": "One of the separate parts of a longer piece of music.",
+  "section": "movements",
+  "source_url": "https://amp.classicfm.com/discover-music/why-dont-we-clap-between-movements/"
+ },
+ {
+  "term": "Mukarrar",
+  "definition": "What a listener calls out to hear a line of Urdu poetry again.",
+  "section": "words",
+  "source_url": "https://www.dawn.com/news/1299275"
+ },
+ {
+  "term": "Mushaira",
+  "definition": "A gathering where Urdu poets read aloud.",
+  "section": "words",
+  "source_url": "https://www.dawn.com/news/1299275"
+ },
+ {
+  "term": "Overtime",
+  "definition": "Extra pay when a show runs past the agreed time.",
+  "section": "overtime",
+  "source_url": "https://playbill.com/article/trim-for-the-new-year-broadway-les-miz-now-runs-2-hours-58-minutes-com-93804"
+ },
+ {
+  "term": "Parterre",
+  "definition": "The floor of the theater, where the Paris claque sat.",
+  "section": "claque",
+  "source_url": "https://www.gwern.net/doc/history/1946-crosten.pdf"
+ },
+ {
+  "term": "Period doubling",
+  "definition": "A crowd halving its clapping speed, which lets it fall into step.",
+  "section": "science",
+  "source_url": "https://www.doi.org/10.1038/35002660"
+ },
+ {
+  "term": "Rewind",
+  "definition": "A DJ stopping a record and starting it again because the crowd asked. Also a reload.",
+  "section": "booth",
+  "source_url": "https://en.wikipedia.org/wiki/Re-Rewind_(The_Crowd_Say_Bo_Selecta)"
+ },
+ {
+  "term": "Setlist",
+  "definition": "The running order of songs, usually with a line above the encore.",
+  "section": "ritual",
+  "source_url": "https://www.thecurrent.org/feature/2020/01/29/have-encores-outlived-their-purpose-discuss"
+ },
+ {
+  "term": "Showstopper",
+  "definition": "A number applauded so hard that the show can't go on.",
+  "section": "stopper",
+  "source_url": "https://www.npr.org/transcripts/150353611"
+ },
+ {
+  "term": "Social contagion",
+  "definition": "A behavior spreading from person to person like an infection.",
+  "section": "science",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4043176"
  }
 ]

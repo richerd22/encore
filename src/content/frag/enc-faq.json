@@ -73,5 +73,35 @@
   "q": "When did curtain calls start?",
   "a": "They became a regular habit in the 19th century, from about the 1820s.",
   "section": "bows"
+ },
+ {
+  "q": "What do people shout for an encore in other countries?",
+  "a": "In France, une autre or bis. In Germany, Zugabe. In Spanish, otra. In Japan, ankoru. In India, once more.",
+  "section": "words"
+ },
+ {
+  "q": "Why do people yell Free Bird at concerts?",
+  "a": "It was Lynyrd Skynyrd's last song, and the crowd shouts for it on their 1976 live album. A Chicago radio host later turned it into a joke.",
+  "section": "freebird"
+ },
+ {
+  "q": "Why don't you clap between movements?",
+  "a": "It's a custom from around 1900. Before that, audiences clapped after every movement.",
+  "section": "movements"
+ },
+ {
+  "q": "What is the longest standing ovation at Cannes?",
+  "a": "Twenty-two minutes, for Pan's Labyrinth in 2006, as reported at the time.",
+  "section": "cannes"
+ },
+ {
+  "q": "What was Bruce Springsteen's longest concert?",
+  "a": "Four hours and six minutes, in Helsinki on July 31, 2012.",
+  "section": "marathon"
+ },
+ {
+  "q": "What is a curtain call in baseball?",
+  "a": "A player comes back out of the dugout to lift his cap because the crowd won't stop cheering.",
+  "section": "dugout"
  }
 ]

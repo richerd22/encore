@@ -56,6 +56,22 @@
   "source_url": "https://wordhistories.net/2018/10/07/elvis-left-building/"
  },
  {
+  "name": "Ted Williams's last home run",
+  "year": "1960",
+  "kind": "Refused",
+  "place": "Boston",
+  "detail": "The crowd called for minutes. He stayed in the dugout.",
+  "source_url": "https://americanheritage.com/last-time"
+ },
+ {
+  "name": "Roger Maris hits 61",
+  "year": "1961",
+  "kind": "Curtain call",
+  "place": "New York",
+  "detail": "His teammates wouldn't let him sit down.",
+  "source_url": "https://www.espn.com/classic/s/add_Maris_Roger.html"
+ },
+ {
   "name": "The Beatles",
   "year": "1965",
   "kind": "Rare",
@@ -78,6 +94,14 @@
   "place": "London",
   "detail": "Police threatened to arrest Freddie Mercury if the show ran on.",
   "source_url": "https://radar.brookes.ac.uk/radar/file/b68d4819-7fb6-de27-f21d-d1b1d1135c03/1/Webster2012one.pdf"
+ },
+ {
+  "name": "Free Bird",
+  "year": "1976",
+  "kind": "Request",
+  "place": "Atlanta",
+  "detail": "The singer asks what they want to hear.",
+  "source_url": "https://wnyc.org/story/40-years-freebird-southern-rock"
  },
  {
   "name": "Hot Chocolate",
@@ -126,6 +150,14 @@
   "place": "Israel",
   "detail": "An encore used to test an unofficial ban.",
   "source_url": "https://brianwise.net/encore-outshined-the-concert/"
+ },
+ {
+  "name": "Pan's Labyrinth",
+  "year": "2006",
+  "kind": "Long run",
+  "place": "Cannes",
+  "detail": "Twenty-two minutes on their feet.",
+  "source_url": "https://ca.news.yahoo.com/longest-standing-ovation-cannes-whopping-080801147.html"
  },
  {
   "name": "George Michael at Wembley",
@@ -208,12 +240,28 @@
   "source_url": "https://www.complex.com/music/2012/06/video-jay-z-and-kanye-west-perform-ns-in-paris-12-times"
  },
  {
+  "name": "Springsteen in Helsinki",
+  "year": "2012",
+  "kind": "Long run",
+  "place": "Helsinki",
+  "detail": "Four hours and six minutes, with 10 encores.",
+  "source_url": "https://jambands.com/?p=50567"
+ },
+ {
   "name": "Camarena in La Cenerentola",
   "year": "2014",
   "kind": "Broke a ban",
   "place": "New York",
   "detail": "The third tenor in 70 years.",
   "source_url": "https://www.latinpost.com/articles/11370/20140429/encore-history-met-javier-camarenas-repetition-last-friday.htm"
+ },
+ {
+  "name": "Once more, at 2 a.m.",
+  "year": "2017",
+  "kind": "Repeat",
+  "place": "New Jersey",
+  "detail": "A. R. Rahman says it's too late, and plays another.",
+  "source_url": "https://www.business-standard.com/amp/article/news-ians/a-r-rahman-gets-encore-on-tamil-song-in-new-york-117071500361_1.html"
  },
  {
   "name": "The electric chair",

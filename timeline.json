@@ -28,6 +28,13 @@
   "source_url": "https://www.gwern.net/doc/history/1946-crosten.pdf"
  },
  {
+  "date": "1882",
+  "label": "Parsifal",
+  "detail": "Wagner asks for no curtain calls, and gets silence.",
+  "era": "Bans",
+  "source_url": "https://cpr.org/2014/06/09/the-clapping-question-should-classical-audiences-applaud-between-movements"
+ },
+ {
   "date": "1887",
   "label": "Toscanini refuses",
   "detail": "And is reportedly challenged to a duel.",
@@ -77,6 +84,20 @@
   "source_url": "https://wordhistories.net/2018/10/07/elvis-left-building/"
  },
  {
+  "date": "1960-09-28",
+  "label": "No cap",
+  "detail": "Ted Williams homers in his last at-bat and won't come out.",
+  "era": "Theater",
+  "source_url": "https://americanheritage.com/last-time"
+ },
+ {
+  "date": "1961-10-01",
+  "label": "Pushed out",
+  "detail": "Roger Maris is made to take a curtain call.",
+  "era": "Theater",
+  "source_url": "https://www.espn.com/classic/s/add_Maris_Roger.html"
+ },
+ {
   "date": "1962-02-20",
   "label": "A printed warning",
   "detail": "The Met tells its audience off about the claque.",
@@ -91,6 +112,27 @@
   "source_url": "https://radar.brookes.ac.uk/radar/file/b68d4819-7fb6-de27-f21d-d1b1d1135c03/1/Webster2012one.pdf"
  },
  {
+  "date": "1969",
+  "label": "Her Majesty",
+  "detail": "The Beatles leave a song after the end.",
+  "era": "Records",
+  "source_url": "https://en.wikipedia.org/wiki/Hidden_track"
+ },
+ {
+  "date": "1971",
+  "label": "Sinatra retires",
+  "detail": "For two years.",
+  "era": "Rock",
+  "source_url": "https://www.songfacts.com/blog/writing/goodbye-hello-ten-farewell-tour-fake-outs"
+ },
+ {
+  "date": "1976",
+  "label": "Free Bird",
+  "detail": "A crowd in Atlanta says what it wants.",
+  "era": "Rock",
+  "source_url": "https://wnyc.org/story/40-years-freebird-southern-rock"
+ },
+ {
   "date": "1978",
   "label": "The ritual",
   "detail": "A review says Bowie conformed to it.",
@@ -103,6 +145,13 @@
   "detail": "Pavarotti's curtain calls in Berlin.",
   "era": "Records",
   "source_url": "https://www.guinnessworldrecords.de/world-records/69661-most-curtain-calls"
+ },
+ {
+  "date": "1991",
+  "label": "Endless, Nameless",
+  "detail": "Ten minutes of silence, then Nirvana.",
+  "era": "Records",
+  "source_url": "https://en.wikipedia.org/wiki/Hidden_track"
  },
  {
   "date": "1991-07-30",
@@ -140,6 +189,20 @@
   "source_url": "https://www.doi.org/10.1038/35002660"
  },
  {
+  "date": "2000-12",
+  "label": "Les Miz gets shorter",
+  "detail": "Fourteen minutes come out, to save on overtime.",
+  "era": "Theater",
+  "source_url": "https://playbill.com/article/trim-for-the-new-year-broadway-les-miz-now-runs-2-hours-58-minutes-com-93804"
+ },
+ {
+  "date": "2006",
+  "label": "22 minutes",
+  "detail": "A record ovation at Cannes.",
+  "era": "Records",
+  "source_url": "https://ca.news.yahoo.com/longest-standing-ovation-cannes-whopping-080801147.html"
+ },
+ {
   "date": "2007-02",
   "label": "La Scala again",
   "detail": "Flórez ends the 74 years.",
@@ -168,6 +231,13 @@
   "source_url": "https://www.npr.org/sections/thetwo-way/2012/07/16/156840164/twist-but-dont-shout-mccartney-springsteen-have-plug-pulled-in-london"
  },
  {
+  "date": "2012-07-31",
+  "label": "Helsinki",
+  "detail": "Springsteen plays for four hours and six minutes.",
+  "era": "Rock",
+  "source_url": "https://ultimateclassicrock.com/bruce-springsteen-ends-european-tour-with-four-hour-show/"
+ },
+ {
   "date": "2013-06",
   "label": "Contagion",
   "detail": "Applause modeled as an infection.",
@@ -180,5 +250,12 @@
   "detail": "Taylor Swift's Eras Tour does without.",
   "era": "Rock",
   "source_url": "https://www.columbian.com/news/2023/may/25/obligatory-encores-on-way-out/"
+ },
+ {
+  "date": "2026",
+  "label": "Special offer",
+  "detail": "A songwriter says he'll play the encore without leaving.",
+  "era": "Rock",
+  "source_url": "https://themusic.com.au/news/ben-lee-says-musicians-are-in-the-middle-of-phasing-out-encores/8D9O4uXk5-Y/04-05-26"
  }
 ]
