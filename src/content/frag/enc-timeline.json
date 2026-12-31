@@ -1,0 +1,149 @@
+[
+ {
+  "date": "1712",
+  "label": "The word",
+  "detail": "English opera audiences are shouting \"encore.\"",
+  "era": "Opera",
+  "source_url": "https://radar.brookes.ac.uk/radar/file/b68d4819-7fb6-de27-f21d-d1b1d1135c03/1/Webster2012one.pdf"
+ },
+ {
+  "date": "1786-05-09",
+  "label": "An emperor steps in",
+  "detail": "Joseph II limits repeats in his court theaters.",
+  "era": "Opera",
+  "source_url": "https://www.mozartdocuments.org/documents/10-may-1786"
+ },
+ {
+  "date": "1791",
+  "label": "A night without one",
+  "detail": "A London reviewer remarks on it.",
+  "era": "Opera",
+  "source_url": "https://www.classical-music.com/articles/encores-3"
+ },
+ {
+  "date": "1831",
+  "label": "Auguste",
+  "detail": "The claque at the Paris Opera at full strength.",
+  "era": "Opera",
+  "source_url": "https://www.gwern.net/doc/history/1946-crosten.pdf"
+ },
+ {
+  "date": "1887",
+  "label": "Toscanini refuses",
+  "detail": "And is reportedly challenged to a duel.",
+  "era": "Bans",
+  "source_url": "https://en.wikipedia.org/wiki/Encore"
+ },
+ {
+  "date": "1924",
+  "label": "The Met says no",
+  "detail": "\"Positively no encores allowed.\"",
+  "era": "Bans",
+  "source_url": "https://brianwise.net/encore-outshined-the-concert/"
+ },
+ {
+  "date": "1933",
+  "label": "La Scala",
+  "detail": "One last exception, then 74 years without.",
+  "era": "Bans",
+  "source_url": "https://playbill.com/article/juan-diego-flrez-sings-first-encore-heard-at-la-scala-in-74-years"
+ },
+ {
+  "date": "1955-05",
+  "label": "Encore after encore",
+  "detail": "Elvis Presley, before the policy changed.",
+  "era": "Rock",
+  "source_url": "https://radar.brookes.ac.uk/radar/file/b68d4819-7fb6-de27-f21d-d1b1d1135c03/1/Webster2012one.pdf"
+ },
+ {
+  "date": "1956-11-23",
+  "label": "He will not return",
+  "detail": "\"Elvis has left the building\" appears in print.",
+  "era": "Rock",
+  "source_url": "https://wordhistories.net/2018/10/07/elvis-left-building/"
+ },
+ {
+  "date": "1962-02-20",
+  "label": "A printed warning",
+  "detail": "The Met tells its audience off about the claque.",
+  "era": "Opera",
+  "source_url": "https://www.cambridge.org/core/journals/theatre-survey/article/brief-history-of-the-claque/D7EC923C2DFC0FFFEEE769DAFC13AF96"
+ },
+ {
+  "date": "1965",
+  "label": "Paris",
+  "detail": "A rare Beatles encore.",
+  "era": "Rock",
+  "source_url": "https://radar.brookes.ac.uk/radar/file/b68d4819-7fb6-de27-f21d-d1b1d1135c03/1/Webster2012one.pdf"
+ },
+ {
+  "date": "1978",
+  "label": "The ritual",
+  "detail": "A review says Bowie conformed to it.",
+  "era": "Rock",
+  "source_url": "https://radar.brookes.ac.uk/radar/file/b68d4819-7fb6-de27-f21d-d1b1d1135c03/1/Webster2012one.pdf"
+ },
+ {
+  "date": "1988-02-24",
+  "label": "165",
+  "detail": "Pavarotti's curtain calls in Berlin.",
+  "era": "Records",
+  "source_url": "https://www.guinnessworldrecords.de/world-records/69661-most-curtain-calls"
+ },
+ {
+  "date": "1991-07-30",
+  "label": "80 minutes",
+  "detail": "Applause for Domingo in Vienna.",
+  "era": "Records",
+  "source_url": "https://mervinblock.com/?p=42"
+ },
+ {
+  "date": "1994",
+  "label": "Tosca",
+  "detail": "Pavarotti repeats an aria at the Met.",
+  "era": "Bans",
+  "source_url": "https://www.npr.org/transcripts/89884693"
+ },
+ {
+  "date": "2000",
+  "label": "Many hands",
+  "detail": "Nature explains why clapping falls into step.",
+  "era": "Science",
+  "source_url": "https://www.doi.org/10.1038/35002660"
+ },
+ {
+  "date": "2007-02",
+  "label": "La Scala again",
+  "detail": "Flórez ends the 74 years.",
+  "era": "Bans",
+  "source_url": "https://playbill.com/article/juan-diego-flrez-sings-first-encore-heard-at-la-scala-in-74-years"
+ },
+ {
+  "date": "2008-04-21",
+  "label": "The Met again",
+  "detail": "And does it in New York.",
+  "era": "Bans",
+  "source_url": "https://www.npr.org/2008/04/23/89884693/show-stopping-aria-encored-at-the-met"
+ },
+ {
+  "date": "2012-07-14",
+  "label": "Hyde Park",
+  "detail": "Springsteen and McCartney go silent.",
+  "era": "Rock",
+  "source_url": "https://www.npr.org/sections/thetwo-way/2012/07/16/156840164/twist-but-dont-shout-mccartney-springsteen-have-plug-pulled-in-london"
+ },
+ {
+  "date": "2013-06",
+  "label": "Contagion",
+  "detail": "Applause modeled as an infection.",
+  "era": "Science",
+  "source_url": "https://royalsociety.org/news/2013/applause-social-contagion"
+ },
+ {
+  "date": "2023",
+  "label": "No encore",
+  "detail": "Taylor Swift's Eras Tour does without.",
+  "era": "Rock",
+  "source_url": "https://www.columbian.com/news/2023/may/25/obligatory-encores-on-way-out/"
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "q": "What do French audiences shout instead of \"encore\"?",
+  "options": [
+   "Bravo",
+   "Bis",
+   "Allez",
+   "Merci"
+  ],
+  "answer": 1,
+  "why": "Latin for twice.",
+  "section": "again"
+ },
+ {
+  "q": "What did Joseph II limit in 1786?",
+  "options": [
+   "Applause",
+   "Opera repeats",
+   "Ticket prices",
+   "Orchestra size"
+  ],
+  "answer": 1,
+  "why": "Only solo numbers could be repeated.",
+  "section": "again"
+ },
+ {
+  "q": "How was Auguste's claque mostly paid?",
+  "options": [
+   "In wine",
+   "In tickets",
+   "By the hour",
+   "In bouquets"
+  ],
+  "answer": 1,
+  "why": "At least 100 for a premiere.",
+  "section": "claque"
+ },
+ {
+  "q": "How many high Cs are in \"Ah! mes amis\"?",
+  "options": [
+   "5",
+   "7",
+   "9",
+   "12"
+  ],
+  "answer": 2,
+  "why": "Flórez sang them twice.",
+  "section": "ban"
+ },
+ {
+  "q": "Where was \"Elvis has left the building\" first printed?",
+  "options": [
+   "Memphis",
+   "Shreveport",
+   "Las Vegas",
+   "Detroit"
+  ],
+  "answer": 3,
+  "why": "November 23, 1956.",
+  "section": "elvis"
+ },
+ {
+  "q": "What's the surest sign an encore is coming?",
+  "options": [
+   "The drummer waves",
+   "The house lights stay down",
+   "The bar reopens",
+   "The crowd is loud"
+  ],
+  "answer": 1,
+  "why": "Up means go home.",
+  "section": "ritual"
+ },
+ {
+  "q": "How far over did George Michael run at Wembley?",
+  "options": [
+   "3 minutes",
+   "13 minutes",
+   "30 minutes",
+   "An hour"
+  ],
+  "answer": 1,
+  "why": "About 10,000 pounds a minute.",
+  "section": "clock"
+ },
+ {
+  "q": "What makes a crowd clap in unison?",
+  "options": [
+   "Clapping faster",
+   "Clapping at half speed",
+   "A conductor",
+   "Louder music"
+  ],
+  "answer": 1,
+  "why": "Slower clapping is easier to match.",
+  "section": "science"
+ },
+ {
+  "q": "How many curtain calls did Pavarotti take in 1988?",
+  "options": [
+   "65",
+   "101",
+   "165",
+   "365"
+  ],
+  "answer": 2,
+  "why": "In Berlin.",
+  "section": "records"
+ },
+ {
+  "q": "What trapped U2 before an encore in 1997?",
+  "options": [
+   "An elevator",
+   "A lemon",
+   "A cage",
+   "A tour bus"
+  ],
+  "answer": 1,
+  "why": "In Oslo.",
+  "section": "odd"
+ }
+]

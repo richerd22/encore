@@ -1,0 +1,79 @@
+# The Encore: why bands leave the stage and come back
+
+> An independent, cited guide to the encore: opera audiences who demanded repeats, the paid clappers of Paris, the bans at La Scala and the Met, Elvis leaving the building, how the modern encore works, curfews, and the science of applause.
+
+Independent cited field guide, 4,612 words, 57 sources, updated December 2026. Independent. Not affiliated with any artist, venue, promoter, theater or label. General information.
+
+## Sections
+- [Again](https://encore.cold.fyi/again/): "Encore" is a French word that the French don't shout. London opera audiences picked it up around 1712, and what they meant by it was literal: sing that one again, right now, in the middle of the show.
+- [Positively no encores](https://encore.cold.fyi/ban/): By the early 20th century serious opera houses had decided that stopping the story to sing the hit twice was vulgar. La Scala and the Metropolitan Opera both shut it down. The bans held for decades, and it took a run of nine high Cs to break them.
+- [The man who ran the applause](https://encore.cold.fyi/claque/): In 1830s Paris you could buy an encore. The Opera's applause was run by a big man in a bright coat named Auguste, who studied the score, placed his people around the house and gave them their cues.
+- [The clappers who never left](https://encore.cold.fyi/after/): The claque spread to Milan, Vienna, London and New York, and outlived everybody who tried to abolish it. The Met was still fighting one in 1962. The Bolshoi had one in the 2010s.
+- [How rock got the encore](https://encore.cold.fyi/rock/): The biggest acts of the 1950s and 1960s mostly didn't do encores. They couldn't. Elvis ran straight to a waiting car, and the Beatles were hustled out before the crowd could reach them. The fixed, expected encore came in with 1970s arena rock.
+- [Elvis has left the building](https://encore.cold.fyi/elvis/): It was a crowd-control announcement. A promoter used it in 1956 to stop fans chasing the car, and it stuck for 20 years because every night there was a building full of people hoping it wasn't true.
+- [Two minutes in the dark](https://encore.cold.fyi/ritual/): The modern encore has steps, and everyone in the room knows them, including the person at the lighting desk. The tell is the house lights. If they stay down, the band is coming back.
+- [The clock](https://encore.cold.fyi/clock/): Most venues have a time after which the sound has to stop. The encore is the part of the show closest to it, so it's the part that gets fined, cut short or unplugged.
+- [Why clapping catches](https://encore.cold.fyi/science/): Applause spreads like a cold. You start because other people have, and you stop because one person got tired. How good the show was has surprisingly little to do with how long it lasts.
+- [Bands that don't](https://encore.cold.fyi/no/): Some acts have never done encores, and more are giving them up. Their reason is mostly the same. The two minutes offstage could be another song.
+- [The longest goodbyes](https://encore.cold.fyi/records/): The record for curtain calls is 165, set by Luciano Pavarotti in Berlin in 1988. It took an hour and seven minutes. That's longer than plenty of concerts.
+- [Encores elsewhere](https://encore.cold.fyi/world/): The most dependable encores in the world are two pieces of Austrian dance music on January 1. The most democratic are in K-pop, where the audience picks the song. And in Korea an "encore" can be an entire concert.
+- [The odd stuff](https://encore.cold.fyi/odd/): Chuck Berry considered an encore to be unpaid overtime. U2 spent part of one locked inside a lemon.
+
+## Tools and data
+- Famous encores: bans, blackouts, firsts and refusals since 1786: https://encore.cold.fyi/moments/ (data https://encore.cold.fyi/moments.json)
+- Encores and applause in numbers: records, waits, fines and claps: https://encore.cold.fyi/numbers/ (data https://encore.cold.fyi/numbers.json)
+- Every passage with its heading, link and plain text: https://encore.cold.fyi/finds.json
+- https://encore.cold.fyi/sections.json, https://encore.cold.fyi/sources.json, https://encore.cold.fyi/timeline.json
+- Everything on one page: https://encore.cold.fyi/all/
+
+## Sister guides
+- https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
+- https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work
+- https://claw.cold.fyi/ - The Claw: how claw machines work
+- https://photobooth.cold.fyi/ - The Photo Booth: how photo booths work
+- https://jukebox.cold.fyi/ - The Jukebox: who owned the jukebox and who got paid
+- https://multiplex.cold.fyi/ - The Multiplex: how movies get made and shown
+- https://animatronic.cold.fyi/ - The Animatronic: who built the robots and why they stopped
+- https://organ.cold.fyi/ - The Organ: who plays the music at a ballgame
+- https://ghostlight.cold.fyi/ - The Ghost Light: why theaters are afraid of the dark
+- https://announcer.cold.fyi/ - The Announcer: the voices of trains, airports and clocks
+- https://ringtone.cold.fyi/ - The Ringtone: how phones learned to sing
+- https://click.cold.fyi/ - The Click: who keeps the time
+- https://horn.cold.fyi/ - The Horn: who honks, and what it means
+- https://banned.cold.fyi/ - Banned in Boston: strange Massachusetts laws, checked
+- https://laugh.cold.fyi/ - The Laugh: how laugh tracks and audiences work
+- https://countdown.cold.fyi/ - The Countdown: why we count backward
+- https://jingle.cold.fyi/ - The Jingle: how radio jingles work
+- https://truck.cold.fyi/ - The Truck: how ice cream truck music works
+- https://testcard.cold.fyi/ - The Test Card: what TV showed when nothing was on
+- https://chime.cold.fyi/ - The Chime: how short sounds work
+- https://library.cold.fyi/ - The Library: how library music works
+- https://hold.cold.fyi/ - The Hold: how hold music works
+- https://mic.cold.fyi/ - The Mic: how microphones work
+- https://fog.cold.fyi/ - The Fog: how stage fog and haze work
+- https://alarm.cold.fyi/ - The Alarm: how cities raise the alarm
+- https://rider.cold.fyi/ - The Rider: what's really in an artist rider
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

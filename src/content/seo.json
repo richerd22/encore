@@ -1,0 +1,138 @@
+{
+ "title": "The Encore: why bands leave the stage and come back",
+ "description": "An independent, cited guide to the encore: opera audiences who demanded repeats, the paid clappers of Paris, the bans at La Scala and the Met, Elvis leaving the building, how the modern encore works, curfews, and the science of applause.",
+ "faq": [
+  {
+   "q": "Why do bands leave the stage and come back?",
+   "a": "It's a ritual that was fixed by the 1970s. The encore is almost always planned and on the setlist. It lets the audience demand more and the band say goodnight."
+  },
+  {
+   "q": "How do you know if there will be an encore?",
+   "a": "Watch the house lights. If they stay down and no music comes over the speakers, the band is coming back."
+  },
+  {
+   "q": "How long do bands wait before an encore?",
+   "a": "Usually one to two minutes."
+  },
+  {
+   "q": "Who first said Elvis has left the building?",
+   "a": "It was printed in the Detroit Times on November 23, 1956, credited to promoter Oscar Davis. Horace Logan used it three weeks later and is usually given the credit."
+  },
+  {
+   "q": "What was a claque?",
+   "a": "An organized group paid in money or tickets to applaud at a theater. The best known worked at the Paris Opera in the 1830s."
+  },
+  {
+   "q": "What is the record for most curtain calls?",
+   "a": "165, for Luciano Pavarotti in Berlin on February 24, 1988, over an hour and seven minutes."
+  }
+ ],
+ "titles": {
+  "again": "What encore means and where it came from",
+  "ban": "Why opera houses banned encores, and who broke the ban",
+  "claque": "The claque: paid applause at the Paris Opera",
+  "after": "Is there still a paid claque? The Met, the Bolshoi, La Scala",
+  "rock": "When did encores become expected at concerts?",
+  "elvis": "Who first said \"Elvis has left the building\"?",
+  "ritual": "How a concert encore works, and how to tell one is coming",
+  "clock": "Concert curfews: fines, cut mics and the encore",
+  "science": "Why applause spreads, and why crowds clap in time",
+  "no": "Bands that don't do encores, and why",
+  "records": "Most curtain calls and longest applause ever",
+  "world": "Encores around the world: Vienna, K-pop and encore concerts",
+  "odd": "U2's lemon, Chuck Berry's fee and other encore stories"
+ },
+ "noticed": [
+  [
+   "The lights are still down",
+   "/ritual/#how-do-you-know-if-there-will-be-an-encore"
+  ],
+  [
+   "They already knew they were coming back",
+   "/ritual/#is-the-encore-on-the-setlist"
+  ],
+  [
+   "What are they doing back there?",
+   "/ritual/#what-do-bands-do-while-they-wait"
+  ],
+  [
+   "They haven't played the hit",
+   "/ritual/#how-do-you-know-if-there-will-be-an-encore"
+  ],
+  [
+   "Everyone started clapping in time",
+   "/science/#why-does-applause-turn-into-a-beat"
+  ],
+  [
+   "The sound just cut out",
+   "/clock/#who-pulled-the-plug-on-springsteen-and-mccartney"
+  ],
+  [
+   "No encore?",
+   "/no/#which-bands-don-t-do-encores"
+  ],
+  [
+   "Has Elvis left the building?",
+   "/elvis/#who-first-said-elvis-has-left-the-building"
+  ],
+  [
+   "Some of these people are paid to clap",
+   "/claque/#what-was-a-claque"
+  ],
+  [
+   "She sang the whole aria again",
+   "/ban/#did-the-met-ban-encores-too"
+  ],
+  [
+   "They booed the tenor",
+   "/after/#who-are-the-loggionisti"
+  ],
+  [
+   "The opener didn't get one",
+   "/rock/#do-support-acts-get-encores"
+  ],
+  [
+   "This ovation is never ending",
+   "/records/#what-is-the-longest-applause-ever"
+  ],
+  [
+   "Who starts the clapping?",
+   "/science/#why-does-everyone-start-clapping-at-once"
+  ],
+  [
+   "The whole concert is called an encore",
+   "/world/#what-is-an-encore-concert-in-k-pop"
+  ],
+  [
+   "Stuck in a lemon",
+   "/odd/#did-u2-really-get-stuck-in-a-lemon"
+  ],
+  [
+   "The French don't say encore",
+   "/again/#what-does-encore-mean"
+  ],
+  [
+   "We refused to leave and it worked",
+   "/no/#what-about-an-encore-nobody-planned"
+  ]
+ ],
+ "aliases": {
+  "what-does-encore-mean": "meaning word french definition",
+  "what-are-the-steps-of-an-encore": "why do bands leave stage come back fake",
+  "how-do-you-know-if-there-will-be-an-encore": "coming back lights over leave tell",
+  "how-long-do-bands-wait-before-an-encore": "minutes break time",
+  "is-the-encore-on-the-setlist": "planned fake setlist",
+  "can-a-band-be-fined-for-playing-too-long": "curfew fine overtime",
+  "why-can-t-a-band-just-keep-playing": "curfew license noise",
+  "what-was-a-claque": "paid clappers applause hired professional",
+  "why-does-applause-turn-into-a-beat": "rhythmic clapping unison sync in time together",
+  "what-is-the-record-for-most-curtain-calls": "pavarotti most curtain calls record",
+  "what-is-the-longest-applause-ever": "longest standing ovation domingo",
+  "which-bands-don-t-do-encores": "no encore skip taylor swift manics foo fighters",
+  "did-the-beatles-do-encores": "beatles",
+  "did-elvis-do-encores": "elvis colonel parker",
+  "why-did-opera-houses-ban-encores": "banned opera toscanini",
+  "what-is-an-encore-concert-in-k-pop": "kpop korea seoul",
+  "did-u2-really-get-stuck-in-a-lemon": "u2 lemon popmart"
+ }
+}
