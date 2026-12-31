@@ -2,7 +2,7 @@
 
 > An independent, cited guide to the encore: opera audiences who demanded repeats, the paid clappers of Paris, the bans at La Scala and the Met, Elvis leaving the building, how the modern encore works, curfews, and the science of applause.
 
-Independent cited field guide, 6,578 words, 87 sources, updated December 2026. Independent. Not affiliated with any artist, venue, promoter, theater or label. General information.
+Independent cited field guide, 7,276 words, 95 sources, updated December 2026. Independent. Not affiliated with any artist, venue, promoter, theater or label. General information.
 
 ## Sections
 - [Again](https://encore.cold.fyi/again/): "Encore" is a French word that the French don't shout. London opera audiences picked it up around 1712, and what they meant by it was literal: sing that one again, right now, in the middle of the show.
@@ -22,7 +22,9 @@ Independent cited field guide, 6,578 words, 87 sources, updated December 2026. I
 - [The pianist's dessert](https://encore.cold.fyi/recital/): A solo recital is the last place where the encore is still a gamble. Nothing is printed, nobody is told what's coming, and the number depends on the room. The average is about three. In 2007 one pianist played 12.
 - [The longest goodbyes](https://encore.cold.fyi/records/): The record for curtain calls is 165, set by Luciano Pavarotti in Berlin in 1988. It took an hour and seven minutes. That's longer than plenty of concerts.
 - [Why everyone stands now](https://encore.cold.fyi/ovation/): On Broadway a standing ovation used to mean something had happened. Now it means the show is over. Critics have been complaining about it since at least the 1990s, and their favorite explanation is the price of the ticket.
+- [Taking a bow](https://encore.cold.fyi/bows/): The curtain call is the encore's quieter cousin. Nobody sings anything, but plenty of shows have used those two minutes to finish the story, save the evening or tip a jug of water over the star.
 - [Encores elsewhere](https://encore.cold.fyi/world/): The most dependable encores in the world are two pieces of Austrian dance music on January 1. The most democratic are in K-pop, where the audience picks the song. And in Korea an "encore" can be an entire concert.
+- [Ankoru](https://encore.cold.fyi/japan/): In Japan the audience still does the work. The lights stay low, thousands of people chant one French word in time, and hardly anyone leaves.
 - [The odd stuff](https://encore.cold.fyi/odd/): Chuck Berry considered an encore to be unpaid overtime. U2 spent part of one locked inside a lemon.
 
 ## Tools and data
@@ -34,6 +36,7 @@ Independent cited field guide, 6,578 words, 87 sources, updated December 2026. I
 
 ## Sister guides
 - https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
+- https://trailer.cold.fyi/ - The Trailer: how movie trailers work
 - https://slot.cold.fyi/ - The Slot: how slot machines work
 - https://playerpiano.cold.fyi/ - The Player Piano: how player pianos work
 - https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work

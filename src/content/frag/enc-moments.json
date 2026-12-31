@@ -40,6 +40,14 @@
   "source_url": "https://www.npr.org/transcripts/150353611"
  },
  {
+  "name": "Arsenic and Old Lace",
+  "year": "1940s",
+  "kind": "Curtain call",
+  "place": "New York",
+  "detail": "Twelve strangers take a bow. They are the bodies.",
+  "source_url": "https://www.npr.org/2012/03/06/147973507/the-theatrical-curtain-call-more-than-just-bows"
+ },
+ {
   "name": "Elvis Presley",
   "year": "1956",
   "kind": "Refused",
@@ -54,6 +62,14 @@
   "place": "Paris",
   "detail": "Off, then back for \"Long Tall Sally.\"",
   "source_url": "https://radar.brookes.ac.uk/radar/file/b68d4819-7fb6-de27-f21d-d1b1d1135c03/1/Webster2012one.pdf"
+ },
+ {
+  "name": "Porgy and Bess",
+  "year": "1970s",
+  "kind": "Curtain call",
+  "place": "Houston",
+  "detail": "Bess wears the red dress for the bows.",
+  "source_url": "https://www.npr.org/2012/03/06/147973507/the-theatrical-curtain-call-more-than-just-bows"
  },
  {
   "name": "Queen in Hyde Park",
@@ -206,6 +222,14 @@
   "place": "On tour",
   "detail": "The Black Keys inflate a 28-foot prop in the break.",
   "source_url": "https://plsn.com/articles/designer-insights/the-black-keys-lets-rock-tour/"
+ },
+ {
+  "name": "JKT48 without an encore",
+  "year": "2025",
+  "kind": "Skipped",
+  "place": "Jakarta",
+  "detail": "A newspaper explains what fans had missed.",
+  "source_url": "https://jabarekspres.com/berita/2025/07/28/encore-jkt48-itu-apa-sih-berikut-maknanya/"
  },
  {
   "name": "Twice in Boston",

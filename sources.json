@@ -505,20 +505,68 @@
  },
  {
   "n": 85,
+  "key": "enc-paris",
+  "title": "Theatre in Paris: Why do performers bow?",
+  "url": "https://www.theatreinparis.com/blog/why-do-performers-bow"
+ },
+ {
+  "n": 86,
+  "key": "enc-nprbow",
+  "title": "NPR: The theatrical curtain call, more than just bows (2012)",
+  "url": "https://www.npr.org/2012/03/06/147973507/the-theatrical-curtain-call-more-than-just-bows"
+ },
+ {
+  "n": 87,
   "key": "enc-boyz",
   "title": "The Korea Herald via Daum: The Boyz wrap up world tour with Seoul encore concerts (2022)",
   "url": "https://v.daum.net/v/20220807170626098"
  },
  {
-  "n": 86,
+  "n": 88,
   "key": "enc-twice",
   "title": "The Korea Herald via Daum: Twice wraps up world tour with two encore concerts (2022)",
   "url": "https://v.daum.net/v/20220517153259867"
  },
  {
-  "n": 87,
+  "n": 89,
   "key": "enc-kt",
   "title": "The Korea Times: K-pop turns concerts into interactive playgrounds (2026)",
   "url": "https://www.koreatimes.co.kr/entertainment/20261226/from-twice-to-seventeen-k-pop-turns-concerts-into-interactive-playgrounds"
+ },
+ {
+  "n": 90,
+  "key": "enc-hinative",
+  "title": "HiNative: How would you call for an encore in Japanese?",
+  "url": "https://hinative.com/questions/26171688"
+ },
+ {
+  "n": 91,
+  "key": "enc-jpguide",
+  "title": "Japan Concert Guide: Concert etiquette (2026)",
+  "url": "https://japanconcertguide.com/guide/at-the-venue/concert-etiquette/"
+ },
+ {
+  "n": 92,
+  "key": "enc-senn",
+  "title": "Live&Access: Japan concert tips (2026)",
+  "url": "https://senncom.jp/en-original/japan-concert-tips/"
+ },
+ {
+  "n": 93,
+  "key": "enc-askjp",
+  "title": "Ask Japan Tickets: Japan concert etiquette (2026)",
+  "url": "https://askjapantickets.com/japan-concert-etiquette-what-international-fans-should-know/"
+ },
+ {
+  "n": 94,
+  "key": "enc-jabar",
+  "title": "Jabar Ekspres: What is a JKT48 encore? (2025, in Indonesian)",
+  "url": "https://jabarekspres.com/berita/2025/07/28/encore-jkt48-itu-apa-sih-berikut-maknanya/"
+ },
+ {
+  "n": 95,
+  "key": "enc-bigbang",
+  "title": "Wikipedia: Japan Dome Tour (Big Bang)",
+  "url": "https://en.wikipedia.org/wiki/Japan_Dome_Tour"
  }
 ]

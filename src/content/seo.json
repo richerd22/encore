@@ -46,7 +46,9 @@
   "stopper": "What is a showstopper? Broadway's real and staged encores",
   "paris": "Jay-Z and Kanye West played one song 12 times: how it happened",
   "booth": "One more tune: do DJs do encores? Rewinds and last records",
-  "crew": "What the crew does during the encore break"
+  "crew": "What the crew does during the encore break",
+  "bows": "The curtain call: when actors started bowing, and the best ones",
+  "japan": "Ankoru: how encores work at concerts in Japan"
  },
  "noticed": [
   [
@@ -144,6 +146,14 @@
   [
    "The DJ stopped the record and started it over",
    "/booth/#what-is-a-rewind"
+  ],
+  [
+   "The dead characters came out and bowed",
+   "/bows/#can-a-curtain-call-be-part-of-the-show"
+  ],
+  [
+   "Everyone was chanting one word in time",
+   "/japan/#what-do-japanese-fans-shout-for-an-encore"
   ]
  ],
  "aliases": {
@@ -171,6 +181,8 @@
   "do-djs-do-encores": "one more tune club dj last song night",
   "what-is-the-most-times-a-song-has-been-played-in-a-row-at-a-concert": "same song repeat jay-z kanye watch the throne same song over and over",
   "what-happens-on-stage-during-the-encore-break": "crew backstage techs roadies roadie stagehands",
-  "what-is-a-showstopper": "broadway musical theater stop the show"
+  "what-is-a-showstopper": "broadway musical theater stop the show",
+  "what-do-japanese-fans-shout-for-an-encore": "japanese japan jpop ankoru chant",
+  "when-did-actors-start-taking-a-curtain-call": "bow bowing curtain call history"
  }
 }

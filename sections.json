@@ -270,6 +270,18 @@
  },
  {
   "n": 18,
+  "slug": "bows",
+  "title": "Taking a bow",
+  "short": "The curtain call is the encore's quieter cousin. Nobody sings anything, but plenty of shows have used those two minutes to finish the story, save the evening or tip a jug of water over the star.",
+  "url": "https://encore.cold.fyi/bows/",
+  "words": 399,
+  "sources": [
+   85,
+   86
+  ]
+ },
+ {
+  "n": 19,
   "slug": "world",
   "title": "Encores elsewhere",
   "short": "The most dependable encores in the world are two pieces of Austrian dance music on January 1. The most democratic are in K-pop, where the audience picks the song. And in Korea an \"encore\" can be an entire concert.",
@@ -280,13 +292,29 @@
    3,
    5,
    73,
-   85,
-   86,
-   87
+   87,
+   88,
+   89
   ]
  },
  {
-  "n": 19,
+  "n": 20,
+  "slug": "japan",
+  "title": "Ankoru",
+  "short": "In Japan the audience still does the work. The lights stay low, thousands of people chant one French word in time, and hardly anyone leaves.",
+  "url": "https://encore.cold.fyi/japan/",
+  "words": 299,
+  "sources": [
+   90,
+   91,
+   92,
+   93,
+   94,
+   95
+  ]
+ },
+ {
+  "n": 21,
   "slug": "odd",
   "title": "The odd stuff",
   "short": "Chuck Berry considered an encore to be unpaid overtime. U2 spent part of one locked inside a lemon.",

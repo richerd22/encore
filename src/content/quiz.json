@@ -166,5 +166,29 @@
   "answer": 1,
   "why": "It happens every night.",
   "section": "stopper"
+ },
+ {
+  "q": "Who took the bows in Arsenic and Old Lace?",
+  "options": [
+   "The writers",
+   "Twelve dead men",
+   "The orchestra",
+   "Nobody"
+  ],
+  "answer": 1,
+  "why": "They were the bodies from the cellar.",
+  "section": "bows"
+ },
+ {
+  "q": "What do Japanese crowds chant for more?",
+  "options": [
+   "Banzai",
+   "Ankoru",
+   "Mo ichido",
+   "Bravo"
+  ],
+  "answer": 1,
+  "why": "It's \"encore\" in Japanese sounds.",
+  "section": "japan"
  }
 ]
