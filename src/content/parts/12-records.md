@@ -24,4 +24,6 @@ Theater kept the first and mostly dropped the second. The curtain call has had a
 
 Nobody keeps an official count for rock. The Cure have been known to come back five times. Prince is documented playing as many as seven. Bob Marley sometimes cut a show in half: about an hour, then off, then another hour.[^enc-globalnews]
 
+For pianists the number to beat is [12](/recital/#who-has-played-the-most-encores-at-a-recital).
+
 Springsteen's encore alone can run half an hour.[^enc-webster]

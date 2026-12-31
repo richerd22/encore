@@ -40,7 +40,9 @@
   "no": "Bands that don't do encores, and why",
   "records": "Most curtain calls and longest applause ever",
   "world": "Encores around the world: Vienna, K-pop and encore concerts",
-  "odd": "U2's lemon, Chuck Berry's fee and other encore stories"
+  "odd": "U2's lemon, Chuck Berry's fee and other encore stories",
+  "recital": "Classical encores: how many pianists play, and the record",
+  "ovation": "Why does every show get a standing ovation now?"
  },
  "noticed": [
   [
@@ -114,6 +116,14 @@
   [
    "We refused to leave and it worked",
    "/no/#what-about-an-encore-nobody-planned"
+  ],
+  [
+   "Everyone stood up, so I did",
+   "/ovation/#why-does-every-show-get-a-standing-ovation"
+  ],
+  [
+   "He's sitting back down at the piano",
+   "/recital/#how-many-encores-does-a-classical-pianist-play"
   ]
  ],
  "aliases": {
@@ -133,6 +143,9 @@
   "did-elvis-do-encores": "elvis colonel parker",
   "why-did-opera-houses-ban-encores": "banned opera toscanini",
   "what-is-an-encore-concert-in-k-pop": "kpop korea seoul",
-  "did-u2-really-get-stuck-in-a-lemon": "u2 lemon popmart"
+  "did-u2-really-get-stuck-in-a-lemon": "u2 lemon popmart",
+  "why-does-every-show-get-a-standing-ovation": "standing ovation broadway stand up everyone inflation",
+  "who-has-played-the-most-encores-at-a-recital": "kissin most encores piano classical record",
+  "how-many-encores-does-a-classical-pianist-play": "classical recital piano number"
  }
 }

@@ -295,48 +295,126 @@
  },
  {
   "n": 50,
-  "key": "enc-guinness",
-  "title": "Guinness World Records: Most curtain calls",
-  "url": "https://www.guinnessworldrecords.com/world-records/69661-most-curtain-calls"
+  "key": "enc-nicholas",
+  "title": "Jeremy Nicholas: The art of the encore",
+  "url": "https://jeremynicholas.com/2015/01/the-art-of-the-encore/"
  },
  {
   "n": 51,
-  "key": "enc-guinnessde",
-  "title": "Guinness World Records: Most curtain calls, full entry",
-  "url": "https://www.guinnessworldrecords.de/world-records/69661-most-curtain-calls"
+  "key": "enc-allegro",
+  "title": "Allegro Films: Evgeny Kissin at the Royal Albert Hall (1997)",
+  "url": "https://www.allegrofilms.com/films/evgeny-kissin/royal-albert-hall"
  },
  {
   "n": 52,
-  "key": "enc-block",
-  "title": "Mervin Block: Checking the longest applause",
-  "url": "https://mervinblock.com/?p=42"
+  "key": "enc-kissindc",
+  "title": "DCist: Evgeny Kissin at the Kennedy Center (2007)",
+  "url": "https://dcist.com/story/07/04/20/evgeny-kissin-b/"
  },
  {
   "n": 53,
-  "key": "enc-globalnews",
-  "title": "Global News: The history of live music encores",
-  "url": "https://globalnews.ca/news/9231373/live-music-concert-encores"
+  "key": "enc-kissinphl",
+  "title": "The Philadelphia Inquirer: Audience demands 10 encores, Kissin obliges (2007)",
+  "url": "https://inquirer.com/philly/entertainment/music/20070427_Audience_demands_10_encores__Kissin_obliges.html"
  },
  {
   "n": 54,
+  "key": "enc-interlude",
+  "title": "Interlude: The art of the piano encore",
+  "url": "https://interlude.hk/please-art-piano-encore/"
+ },
+ {
+  "n": 55,
+  "key": "enc-kissinchi",
+  "title": "Chicago on the Aisle: Encore! Maybe just one (2026)",
+  "url": "https://chicagoontheaisle.com/2026/05/21/encore-encore-maybe-just-one-kissins-fans-were-dazzled-he-was-dazed-by-da-bums-rush/"
+ },
+ {
+  "n": 56,
   "key": "enc-gramophone",
   "title": "Gramophone: The surprising history of the encore (2015)",
   "url": "https://gramophone.co.uk/feature/more-the-surprising-history-of-the-encore"
  },
  {
-  "n": 55,
+  "n": 57,
+  "key": "enc-crosseyed",
+  "title": "The Cross-Eyed Pianist: The art of the piano encore",
+  "url": "https://crosseyedpianist.com/2017/02/28/more-please-the-art-of-the-piano-encore/"
+ },
+ {
+  "n": 58,
+  "key": "enc-guinness",
+  "title": "Guinness World Records: Most curtain calls",
+  "url": "https://www.guinnessworldrecords.com/world-records/69661-most-curtain-calls"
+ },
+ {
+  "n": 59,
+  "key": "enc-guinnessde",
+  "title": "Guinness World Records: Most curtain calls, full entry",
+  "url": "https://www.guinnessworldrecords.de/world-records/69661-most-curtain-calls"
+ },
+ {
+  "n": 60,
+  "key": "enc-block",
+  "title": "Mervin Block: Checking the longest applause",
+  "url": "https://mervinblock.com/?p=42"
+ },
+ {
+  "n": 61,
+  "key": "enc-globalnews",
+  "title": "Global News: The history of live music encores",
+  "url": "https://globalnews.ca/news/9231373/live-music-concert-encores"
+ },
+ {
+  "n": 62,
+  "key": "enc-coveney",
+  "title": "WhatsOnStage: Over ovation inflation (2012)",
+  "url": "https://www.whatsonstage.com/west-end-theatre/news/over-ovation-inflation_4044.html"
+ },
+ {
+  "n": 63,
+  "key": "enc-wjla",
+  "title": "WJLA: Are standing ovations becoming meaningless?",
+  "url": "https://wjla.com/news/entertainment/gallery/are-standing-ovations-becoming-meaningless--2778?photo=1"
+ },
+ {
+  "n": 64,
+  "key": "enc-utimes",
+  "title": "The University Times: The overuse of standing ovations (2025)",
+  "url": "https://universitytimes.ie/?p=111385"
+ },
+ {
+  "n": 65,
+  "key": "enc-bruin",
+  "title": "Daily Bruin: Audience approval dished indiscriminately (1996)",
+  "url": "https://dailybruin.com/1996/12/04/audience-approval-dished-indep/"
+ },
+ {
+  "n": 66,
+  "key": "enc-straz",
+  "title": "Straz Center: What is up with not sitting down? (2016)",
+  "url": "https://blog.strazcenter.org/2016/12/20/what-is-up-with-not-sitting-down/?amp=1"
+ },
+ {
+  "n": 67,
+  "key": "enc-phillymag",
+  "title": "Philadelphia Magazine: America could use fewer standing ovations (2012)",
+  "url": "https://www.phillymag.com/news/2012/04/04/america-standing-ovations-booing/"
+ },
+ {
+  "n": 68,
   "key": "enc-boyz",
   "title": "The Korea Herald via Daum: The Boyz wrap up world tour with Seoul encore concerts (2022)",
   "url": "https://v.daum.net/v/20220807170626098"
  },
  {
-  "n": 56,
+  "n": 69,
   "key": "enc-twice",
   "title": "The Korea Herald via Daum: Twice wraps up world tour with two encore concerts (2022)",
   "url": "https://v.daum.net/v/20220517153259867"
  },
  {
-  "n": 57,
+  "n": 70,
   "key": "enc-kt",
   "title": "The Korea Times: K-pop turns concerts into interactive playgrounds (2026)",
   "url": "https://www.koreatimes.co.kr/entertainment/20261226/from-twice-to-seventeen-k-pop-turns-concerts-into-interactive-playgrounds"

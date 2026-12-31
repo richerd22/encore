@@ -2,7 +2,7 @@
 
 > An independent, cited guide to the encore: opera audiences who demanded repeats, the paid clappers of Paris, the bans at La Scala and the Met, Elvis leaving the building, how the modern encore works, curfews, and the science of applause.
 
-Independent cited field guide, 4,612 words, 57 sources, updated December 2026. Independent. Not affiliated with any artist, venue, promoter, theater or label. General information.
+Independent cited field guide, 5,287 words, 70 sources, updated December 2026. Independent. Not affiliated with any artist, venue, promoter, theater or label. General information.
 
 ## Sections
 - [Again](https://encore.cold.fyi/again/): "Encore" is a French word that the French don't shout. London opera audiences picked it up around 1712, and what they meant by it was literal: sing that one again, right now, in the middle of the show.
@@ -15,7 +15,9 @@ Independent cited field guide, 4,612 words, 57 sources, updated December 2026. I
 - [The clock](https://encore.cold.fyi/clock/): Most venues have a time after which the sound has to stop. The encore is the part of the show closest to it, so it's the part that gets fined, cut short or unplugged.
 - [Why clapping catches](https://encore.cold.fyi/science/): Applause spreads like a cold. You start because other people have, and you stop because one person got tired. How good the show was has surprisingly little to do with how long it lasts.
 - [Bands that don't](https://encore.cold.fyi/no/): Some acts have never done encores, and more are giving them up. Their reason is mostly the same. The two minutes offstage could be another song.
+- [The pianist's dessert](https://encore.cold.fyi/recital/): A solo recital is the last place where the encore is still a gamble. Nothing is printed, nobody is told what's coming, and the number depends on the room. The average is about three. In 2007 one pianist played 12.
 - [The longest goodbyes](https://encore.cold.fyi/records/): The record for curtain calls is 165, set by Luciano Pavarotti in Berlin in 1988. It took an hour and seven minutes. That's longer than plenty of concerts.
+- [Why everyone stands now](https://encore.cold.fyi/ovation/): On Broadway a standing ovation used to mean something had happened. Now it means the show is over. Critics have been complaining about it since at least the 1990s, and their favorite explanation is the price of the ticket.
 - [Encores elsewhere](https://encore.cold.fyi/world/): The most dependable encores in the world are two pieces of Austrian dance music on January 1. The most democratic are in K-pop, where the audience picks the song. And in Korea an "encore" can be an entire concert.
 - [The odd stuff](https://encore.cold.fyi/odd/): Chuck Berry considered an encore to be unpaid overtime. U2 spent part of one locked inside a lemon.
 

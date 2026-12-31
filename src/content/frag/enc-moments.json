@@ -88,6 +88,14 @@
   "source_url": "https://radar.brookes.ac.uk/radar/file/b68d4819-7fb6-de27-f21d-d1b1d1135c03/1/Webster2012one.pdf"
  },
  {
+  "name": "Kissin at the Proms",
+  "year": "1997",
+  "kind": "Long run",
+  "place": "London",
+  "detail": "Seven encores, the longest run the festival had seen.",
+  "source_url": "https://www.allegrofilms.com/films/evgeny-kissin/royal-albert-hall"
+ },
+ {
   "name": "Barenboim plays Wagner",
   "year": "2001",
   "kind": "Statement",
@@ -110,6 +118,14 @@
   "place": "Milan",
   "detail": "Nine high Cs, then nine more. The first in 74 years.",
   "source_url": "https://playbill.com/article/juan-diego-flrez-sings-first-encore-heard-at-la-scala-in-74-years"
+ },
+ {
+  "name": "Kissin at Carnegie Hall",
+  "year": "2007",
+  "kind": "Long run",
+  "place": "New York",
+  "detail": "Twelve encores.",
+  "source_url": "https://www.classical-music.com/articles/encores-3"
  },
  {
   "name": "Flórez at the Met",
@@ -158,5 +174,13 @@
   "place": "Boston",
   "detail": "The loudest cheer picked \"TT.\"",
   "source_url": "https://www.koreatimes.co.kr/entertainment/20261226/from-twice-to-seventeen-k-pop-turns-concerts-into-interactive-playgrounds"
+ },
+ {
+  "name": "Kissin in Chicago",
+  "year": "2026",
+  "kind": "Cut off",
+  "place": "Chicago",
+  "detail": "Told he couldn't play a third. The hall apologized.",
+  "source_url": "https://chicagoontheaisle.com/2026/05/21/encore-encore-maybe-just-one-kissins-fans-were-dazzled-he-was-dazed-by-da-bums-rush/"
  }
 ]
